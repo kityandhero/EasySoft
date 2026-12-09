@@ -51,7 +51,7 @@ var app = builder.Build();
 #region RabbitMQ Collector
 
 // 4) 宿主已启动，所有子总线通道就绪，入口直接调用。
-// 解析 RabbitMQRabbitMQInformationCollector 触发 Keyed 工厂委托，返回包装根容器 IMessageBus 的适配器。
+// 解析 RabbitMQInformationCollector 触发 Keyed 工厂委托，返回包装根容器 IMessageBus 的适配器。
 // 发布 RabbitMQInformationCollectedEvent 时，复合总线自动路由到 "infra" 子总线。
 // var collector = app.Services.GetRequiredService<IRabbitMQInformationCollector>();
 

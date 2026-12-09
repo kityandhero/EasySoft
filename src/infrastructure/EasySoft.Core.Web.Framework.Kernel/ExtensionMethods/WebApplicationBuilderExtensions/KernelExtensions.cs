@@ -1,25 +1,26 @@
-﻿using Asp.Versioning;
+﻿using EasySoft.Core.AccessWayTransceiver.Extensions;
 using EasySoft.Core.AdvanceNLog.AspNetCore.ExtensionMethods;
 using EasySoft.Core.AdvanceTrace.Assists;
 using EasySoft.Core.AdvanceTrace.Extensions;
 using EasySoft.Core.AuthenticationCore.Assists;
 using EasySoft.Core.CacheAspNetCore.ExtensionMethods;
 using EasySoft.Core.CacheCore.ExtensionMethods;
+using EasySoft.Core.ChannelCheckTransceiver.Extensions;
 using EasySoft.Core.EasyToken.ExtensionMethods;
+using EasySoft.Core.ErrorLogTransceiver.Extensions;
+using EasySoft.Core.GeneralLogTransceiver.Extensions;
 using EasySoft.Core.JsonWebToken.ExtensionMethods;
 using EasySoft.Core.Mapster.ExtensionMethods;
 using EasySoft.Core.MediatR.ExtensionMethods;
 using EasySoft.Core.Messaging.SlimMessageBus.Extensions;
 using EasySoft.Core.MiniProfiler.AspNetCore.ExtensionMethods;
-using EasySoft.Core.Web.Framework.Kernel.Assists;
+using EasySoft.Core.SqlLogTransceiver.Extensions;
 using EasySoft.UtilityTools.AspNetCore.Assists;
 using EasySoft.UtilityTools.AspNetCore.Extensions;
 using EasySoft.UtilityTools.Core.Assists;
 using EasySoft.UtilityTools.Core.Extensions;
 using EasySoft.UtilityTools.Standard.Interfaces;
 using Masuit.Tools;
-using Microsoft.AspNetCore.Http;
-using Microsoft.Extensions.Hosting.Internal;
 
 namespace EasySoft.Core.Web.Framework.Kernel.ExtensionMethods.WebApplicationBuilderExtensions;
 
@@ -276,6 +277,41 @@ public static class KernelExtensions
                 o.MaxPayloadLength = maxPayloadLengthConfigValue.Value;
             }
         );
+
+        #endregion
+
+        #region AccessWayTransceiverProducer
+
+        builder.AddAccessWayTransceiverCore();
+        builder.AddAccessWayCollector();
+
+        #endregion
+
+        #region ErrorLogTransceiverProducer
+
+        builder.AddErrorLogTransceiverCore();
+        builder.AddErrorLogCollector();
+
+        #endregion
+
+        #region GeneralLogTransceiverProducer
+
+        builder.AddGeneralLogTransceiverCore();
+        builder.AddGeneralLogCollector();
+
+        #endregion
+
+        #region SqlLogTransceiverProducer
+
+        builder.AddSqlLogTransceiverCore();
+        builder.AddSqlLogCollector();
+
+        #endregion
+
+        #region ChannelCheckTransceiverProducer
+
+        builder.AddChannelCheckTransceiverCore();
+        builder.AddChannelCheckCollector();
 
         #endregion
 

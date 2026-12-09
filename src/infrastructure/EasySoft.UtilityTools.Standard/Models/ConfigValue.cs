@@ -35,9 +35,10 @@ public class ConfigValue<T>
     /// <returns></returns>
     public string ToArrowDescription()
     {
-        var v = Value.ToString();
+        var v = Value.IsBoolean() ? Value.ToString()?.ToLower() : Value.ToString();
 
-        return $"{Node} -> {(string.IsNullOrWhiteSpace(v) ? "not set, default value will be used" : v)}.";
+        return
+            $"{Node} -> {(string.IsNullOrWhiteSpace(v) ? "not set, default value will be used" : v)}{(string.IsNullOrWhiteSpace(EffectiveValueDescription) ? "" : $", effective value is {EffectiveValueDescription}")}.";
     }
 
     /// <summary>

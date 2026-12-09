@@ -1,14 +1,15 @@
 ﻿using EasySoft.UtilityTools.Core.Assists;
+using Microsoft.Extensions.Logging;
 
 namespace EasySoft.Core.Hosting.Framework.Kernel.Extensions.HostBuilderExtensions;
 
 public static class BuildExtensions
 {
-    public static IHost BuildWebApplication(
+    public static IHost BuildHost(
         this IHostBuilder builder
     )
     {
-        var app = builder.Build();
+        var host = builder.Build();
 
         #region SetProvider
 
@@ -16,7 +17,7 @@ public static class BuildExtensions
             $"SetProvider after build application."
         );
 
-        ServiceProviderAssist.SetProvider(app.Services);
+        ServiceProviderAssist.SetProvider(host.Services);
 
         #endregion
 
@@ -24,7 +25,11 @@ public static class BuildExtensions
 
         // LoggerFactoryAssist.SetLoggerFactory(app.Services.GetRequiredService<ILoggerFactory>());
 
-        // LoggerAssist.SetLogger(app.Logger);
+        var loggerFactory = ServiceProviderAssist.GetProvider().GetRequiredService<ILoggerFactory>();
+
+        var logger = loggerFactory.CreateLogger("common");
+
+        LoggerAssist.SetLogger(logger);
 
         // StartupConfigMessageAssist.AddConfig(
         //     $"Environment is {EnvironmentAssist.GetEnvironment().EnvironmentName}."
@@ -72,6 +77,6 @@ public static class BuildExtensions
 
         // app.RegisterWorks();
 
-        return app;
+        return host;
     }
 }

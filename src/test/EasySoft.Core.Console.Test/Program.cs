@@ -1,10 +1,12 @@
-﻿using EasySoft.Core.CacheCore.ExtensionMethods;
-using EasySoft.Core.CacheImplementation.ExtensionMethods;
-using EasySoft.Core.Hosting.Framework.Kernel.Assists;
+﻿using EasySoft.Core.Hosting.Framework.Kernel.Assists;
+using EasySoft.Core.Hosting.Framework.Kernel.Extensions.HostBuilderExtensions;
 using EasySoft.UtilityTools.Core.Assists;
+using Microsoft.Extensions.Hosting;
 
 var hostBuilder = HostBuilderAssist.CreateBuilder(args);
 
-var host = hostBuilder.Build();
+var host = hostBuilder.BuildHost();
 
-host.StartAsync();
+LoggerAssist.Debug("Debug");
+
+await host.RunAsync();

@@ -50,7 +50,7 @@ internal static class WebApplicationBuilderExtensions
 
         builder.Services.AddTransient<IMaintainSuperRoleDetector, MaintainSuperRoleDetector>();
 
-        builder.AddChannelCheckRabbitMQOnlyConsumer<ChannelCheckConsumer>();
+        builder.AddChannelCheckConsumer<ChannelCheckConsumer>();
 
         builder.AddDetectionAppPublicKey();
 

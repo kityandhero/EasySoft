@@ -12,6 +12,7 @@ using EasySoft.UtilityTools.Core.Extensions;
 using EasySoft.UtilityTools.Standard.Extensions;
 using EasySoft.UtilityTools.Standard.Interfaces;
 using EasySoft.UtilityTools.Standard.Models;
+using Microsoft.Extensions.Configuration;
 
 namespace EasySoft.Core.Hosting.Framework.Kernel.Assists;
 
@@ -51,30 +52,21 @@ public static class HostBuilderAssist
     {
         var builder = Host.CreateDefaultBuilder(args);
 
-        StartUpConfigureInit<TStartUpConfigure>();
-
         StartupDescriptionMessageAssist.AddExecute(
             $"{nameof(CreateBuilder)}<{typeof(TStartUpConfigure).Name}>."
         );
 
-        return CreateCore(builder, channel);
+        return CreateCore<TStartUpConfigure>(builder, channel);
     }
 
-    private static IHostBuilder CreateCore(
+    private static IHostBuilder CreateCore<TStartUpConfigure>(
         IHostBuilder builder,
         IChannel channel
-    )
+    ) where TStartUpConfigure : IStartUpConfigure
     {
         StartupDescriptionMessageAssist.AddExecute(
             $"{nameof(CreateCore)}."
         );
-
-        if (!string.IsNullOrWhiteSpace(HostEnvironmentAssist.GetEnvironmentAliasName()))
-        {
-            StartupDescriptionMessageAssist.AddPrompt(
-                "Current loading custom config file both with normal and special env, like simpleConfig.json and simpleConfig.dev.json."
-            );
-        }
 
         builder.ConfigureHostConfiguration(_ =>
                 {
@@ -90,6 +82,8 @@ public static class HostBuilderAssist
             // )
             .ConfigureServices((hostBuilderContext, services) =>
                 {
+                    StartUpConfigureInit<TStartUpConfigure>(hostBuilderContext.Configuration);
+
                     HostEnvironmentAssist.SetEnvironment(hostBuilderContext.HostingEnvironment);
 
                     services.AddApplicationConfigureAssist(hostBuilderContext.Configuration);
@@ -132,9 +126,11 @@ public static class HostBuilderAssist
         return builder;
     }
 
-    private static void StartUpConfigureInit<TStartUpConfigure>() where TStartUpConfigure : IStartUpConfigure
+    private static void StartUpConfigureInit<TStartUpConfigure>(
+        IConfiguration configuration
+    ) where TStartUpConfigure : IStartUpConfigure
     {
-        typeof(TStartUpConfigure).Create<IStartUpConfigure>().Init();
+        typeof(TStartUpConfigure).Create<IStartUpConfigure>().Init(configuration);
 
         var startUpConfigureInfo = $"{typeof(TStartUpConfigure).Name}.{nameof(IStartUpConfigure.Init)}";
 

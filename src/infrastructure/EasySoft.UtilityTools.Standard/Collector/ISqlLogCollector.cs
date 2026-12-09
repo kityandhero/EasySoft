@@ -1,4 +1,6 @@
-﻿namespace EasySoft.UtilityTools.Standard.Collector;
+﻿using EasySoft.UtilityTools.Standard.Messages;
+
+namespace EasySoft.UtilityTools.Standard.Collector;
 
 /// <summary>
 /// SQL日志收集器
@@ -29,4 +31,11 @@ public interface ISqlLogCollector
         int collectMode,
         string databaseChannel
     );
+
+    /// <summary>
+    /// 发送
+    /// </summary>
+    /// <param name="item">消息体</param>
+    /// <returns>发送结果</returns>
+    public bool Publish(SqlLogTransitiveMessage item);
 }

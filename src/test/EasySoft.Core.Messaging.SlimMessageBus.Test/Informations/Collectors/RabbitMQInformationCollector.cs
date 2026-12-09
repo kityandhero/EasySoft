@@ -9,15 +9,15 @@ namespace EasySoft.Core.Messaging.SlimMessageBus.Test.Informations.Collectors;
 /// 不感知 SlimMessageBus、RabbitMQ 或隔离单元的存在。
 /// 注册为根容器单例，应用内所有程序集共享同一实例。
 /// </summary>
-public sealed class RabbitMQRabbitMQInformationCollector : IRabbitMQInformationCollector
+public sealed class RabbitMQInformationCollector : IRabbitMQInformationCollector
 {
     private readonly IOutboundMessageBus _bus;
- 
+
     /// <param name="bus">
     /// 基础设施单元的出站总线。通过 <see cref="FromKeyedServicesAttribute"/> 按 Key 注入，
     /// 不通过业务路由门面，避免污染业务路由表。
     /// </param>
-    public RabbitMQRabbitMQInformationCollector(
+    public RabbitMQInformationCollector(
         [FromKeyedServices("infra-messaging")] IOutboundMessageBus bus
     )
     {

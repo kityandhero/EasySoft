@@ -13,4 +13,5 @@ global using Microsoft.Extensions.Options;
 global using Newtonsoft.Json;
 global using SlimMessageBus;
 global using SlimMessageBus.Host;
+global using SlimMessageBus.Host.Memory;
 global using SlimMessageBus.Host.RabbitMQ;

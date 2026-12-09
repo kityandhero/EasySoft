@@ -89,6 +89,15 @@ public static class StartupConfigMessageAssist
     }
 
     /// <summary>
+    /// Add config collection
+    /// </summary>
+    /// <param name="messageCollection">信息集合</param>
+    public static void AddConfigCollection(ICollection<string> messageCollection)
+    {
+        messageCollection.ForEach(o => { AddConfig(o, ""); });
+    }
+
+    /// <summary>
     /// AddTraceDivider
     /// </summary>
     /// <param name="divider"></param>

@@ -11,7 +11,7 @@ public class StartUpConfigure : IStartUpConfigure
     /// Init
     /// </summary>
     /// <exception cref="NotImplementedException"></exception>
-    public void Init()
+    public void Init(IConfiguration configuration)
     {
         Core.Assists.ApplicationAssist.InitManagement();
 

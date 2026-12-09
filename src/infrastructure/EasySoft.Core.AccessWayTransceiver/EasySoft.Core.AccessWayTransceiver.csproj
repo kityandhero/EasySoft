@@ -17,10 +17,6 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <FrameworkReference Include="Microsoft.AspNetCore.App"/>
-    </ItemGroup>
-
-    <ItemGroup>
         <PackageReference Include="SlimMessageBus"/>
         <PackageReference Include="SlimMessageBus.Host"/>
         <PackageReference Include="SlimMessageBus.Host.Interceptor"/>

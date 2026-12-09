@@ -2,6 +2,7 @@
 using EasySoft.Core.AccessWayTransceiver.Extensions;
 using EasySoft.Core.AdvanceNLog.AspNetCore.ExtensionMethods;
 using EasySoft.Core.ChannelCheckTransceiver.Extensions;
+using EasySoft.Core.ErrorLogTransceiver.Collectors;
 using EasySoft.Core.ErrorLogTransceiver.Extensions;
 using EasySoft.Core.GeneralLogTransceiver.Test;
 using EasySoft.Core.Messaging.SlimMessageBus.Extensions;
@@ -24,25 +25,29 @@ builder.AddAdvanceNLog();
 
 builder.Services.AddKernelMessagingWithJson();
 
-builder.AddAccessWayRabbitMQOnlyProducer();
+// builder.AddAccessWayProducer();
 
 // builder.AddAccessWayRabbitMQTransceiver<CustomAccessWayConsumer>();
 
-// builder.AddGeneralLogRabbitMQOnlyProducer();
+// builder.AddGeneralLogCollector();
 
-builder.AddErrorLogRabbitMQOnlyProducer();
+builder.AddErrorLogTransceiverCore();
+builder.AddErrorLogCollector();
+builder.AddErrorLogConsumer<ErrorLogConsumer>();
 
 // builder.AddSqlLogRabbitMQOnlyProducer();
 
-builder.AddChannelCheckRabbitMQOnlyProducer();
+// builder.AddChannelCheckCollector();
 
 #endregion
 
 var app = builder.Build();
 
+LoggerAssist.SetLogger(app.Logger);
+
 #region RabbitMQ Test Producer
 
-var collector = app.Services.GetRequiredService<AccessWayCollector>();
+var collector = app.Services.GetRequiredService<ErrorLogCollector>();
 
 app.Lifetime.ApplicationStarted.Register(() =>
     {
@@ -53,13 +58,13 @@ app.Lifetime.ApplicationStarted.Register(() =>
                 for (var i = 0; i < 100; i++)
                 {
                     collector.Publish(
-                        new AccessWayTransitiveMessage
+                        new ErrorLogTransitiveMessage
                         {
-                            // Message = $"test-error-{i}"
+                            Message = $"test-error-{i}"
 
                             // Channel = $"test-channel-{i}"
 
-                            GuidTag = $"test-access_way-{i}"
+                            // GuidTag = $"test-access_way-{i}"
                         }
                     );
                 }

@@ -1,5 +1,5 @@
-﻿using EasySoft.UtilityTools.Standard.Messages;
-using EasySoft.UtilityTools.Standard.Queues;
+﻿using EasySoft.UtilityTools.Standard.Collector;
+using EasySoft.UtilityTools.Standard.Messages;
 
 namespace EasySoft.Core.EntityFramework.Interceptors;
 
@@ -108,7 +108,9 @@ public class LogCommandInterceptor : DbCommandInterceptor
             logger.LogAdvancePrompt(sqlAdjust);
         }
 
-        SqlLogInnerQueue.Enqueue(
+        var sqlLogCollector = ServiceProviderAssist.GetProvider().GetRequiredService<ISqlLogCollector>();
+
+        sqlLogCollector.Publish(
             new SqlLogTransitiveMessage
             {
                 Flag = UniqueIdAssist.CreateUUID(),

@@ -75,14 +75,14 @@ public static class RabbitMQServiceExtensions
             }
         );
 
-        services.AddSingleton<IRabbitMQInformationCollector, RabbitMQRabbitMQInformationCollector>();
+        services.AddSingleton<IRabbitMQInformationCollector, RabbitMQInformationCollector>();
 
         return services;
     }
 
     /// <summary>
     /// 声明 RabbitMQInformationCollectedEvent 的消费者与队列绑定。
-    /// 只在负责收消息的服务中调用，引用消费者实现程序集，不引用 RabbitMQRabbitMQInformationCollector。
+    /// 只在负责收消息的服务中调用，引用消费者实现程序集，不引用 RabbitMQInformationCollector。
     /// </summary>
     public static IServiceCollection AddInfraRabbitMQConsumer(
         this IServiceCollection services,

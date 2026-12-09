@@ -1,4 +1,5 @@
 ﻿using EasySoft.UtilityTools.Standard.Enums;
+using EasySoft.UtilityTools.Standard.Messages;
 
 namespace EasySoft.UtilityTools.Standard.Collector;
 
@@ -39,4 +40,11 @@ public interface IGeneralLogCollector
         object content,
         CustomValueType contentValueType
     );
+
+    /// <summary>
+    /// 发送
+    /// </summary>
+    /// <param name="item">消息体</param>
+    /// <returns>发送结果</returns>
+    public bool Publish(GeneralLogTransitiveMessage item);
 }

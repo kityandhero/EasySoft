@@ -53,7 +53,7 @@ public static class WebApplicationBuilderAssist
 
         // GeneralConfigAssist.Init();
 
-        StartUpConfigureInit<TStartUpConfigure>();
+        StartUpConfigureInit<TStartUpConfigure>(builder.Configuration);
 
         StartupDescriptionMessageAssist.AddExecute(
             $"{nameof(CreateBuilder)}<{typeof(TStartUpConfigure).Name}>."
@@ -69,9 +69,11 @@ public static class WebApplicationBuilderAssist
         return CreateCore(builder, channel);
     }
 
-    private static void StartUpConfigureInit<TStartUpConfigure>() where TStartUpConfigure : IStartUpConfigure
+    private static void StartUpConfigureInit<TStartUpConfigure>(
+        IConfiguration configuration
+    ) where TStartUpConfigure : IStartUpConfigure
     {
-        typeof(TStartUpConfigure).Create<IStartUpConfigure>().Init();
+        typeof(TStartUpConfigure).Create<IStartUpConfigure>().Init(configuration);
 
         var startUpConfigureInfo = $"{typeof(TStartUpConfigure).Name}.{nameof(IStartUpConfigure.Init)}";
 

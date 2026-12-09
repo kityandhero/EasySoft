@@ -1,4 +1,5 @@
-﻿using EasySoft.Simple.Single.Application.Common;
+﻿using EasySoft.Core.AuthenticationCore.Assists;
+using EasySoft.Simple.Single.Application.Common;
 using EasySoft.Simple.Single.Application.PrepareStartWorks;
 using EasySoft.Simple.Single.Application.Security;
 using EasySoft.UtilityTools.AspNetCore.Configures;
@@ -18,7 +19,7 @@ public class StartUpConfigure : IStartUpConfigure
     /// Init
     /// </summary>
     /// <exception cref="NotImplementedException"></exception>
-    public void Init()
+    public void Init(IConfiguration configuration)
     {
         // AuxiliaryConfigure.PromptStartupExecuteMessage = true;
 
@@ -65,8 +66,10 @@ public class StartUpConfigure : IStartUpConfigure
             )
         );
 
+        var tokenNameConfigValue = AuthenticationConfigureAssist.GetTokenName(configuration);
+
         SwaggerConfigure.SecurityScheme = new KeyValuePair<string, OpenApiSecurityScheme>(
-            GeneralConfigAssist.GetTokenName(),
+            tokenNameConfigValue.Value,
             new OpenApiSecurityScheme
             {
                 Description = "Cookie认证",

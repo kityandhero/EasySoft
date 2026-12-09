@@ -8,7 +8,7 @@ namespace EasySoft.Simple.Tradition.Client.WebApi;
 
 public class StartUpConfigure : IStartUpConfigure
 {
-    public void Init()
+    public void Init(IConfiguration configuration)
     {
         ApplicationAssist.Init();
 
@@ -20,10 +20,7 @@ public class StartUpConfigure : IStartUpConfigure
                     {
                         applicationBuilder.AddPermissionVerification<ApplicationPermissionObserver>();
                     }
-                ),
-            new ExtraAction<WebApplicationBuilder>()
-                .SetName("AddCapEventSubscriber")
-                .SetAction(applicationBuilder => { applicationBuilder.AddCapSubscriber<CapEventSubscriber>(); })
+                )
         );
     }
 }

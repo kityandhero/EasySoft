@@ -1,5 +1,4 @@
 ﻿using EasySoft.Core.GeneralLogTransceiver.Collectors;
-using Microsoft.Extensions.Hosting;
 
 namespace EasySoft.Core.GeneralLogTransceiver.Services;
 

@@ -1,4 +1,5 @@
 ﻿using EasySoft.UtilityTools.Standard.Interfaces;
+using EasySoft.UtilityTools.Standard.Messages;
 
 namespace EasySoft.UtilityTools.Standard.Collector;
 
@@ -26,4 +27,11 @@ public interface IErrorLogCollector
         long operatorId,
         IRequestInfo requestInfo = null
     );
+
+    /// <summary>
+    /// 发送
+    /// </summary>
+    /// <param name="item">消息体</param>
+    /// <returns>发送结果</returns>
+    public bool Publish(ErrorLogTransitiveMessage item);
 }

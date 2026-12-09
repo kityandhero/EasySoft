@@ -1,4 +1,5 @@
-﻿using EasySoft.Core.DynamicConfig.Assists;
+﻿using EasySoft.Core.AuthenticationCore.Assists;
+using EasySoft.Core.DynamicConfig.Assists;
 using EasySoft.Core.Web.Framework.Kernel.ExtensionMethods;
 using EasySoft.UtilityTools.AspNetCore.Extensions;
 
@@ -17,15 +18,17 @@ public class TokenAuthController : AreaControllerCore
     {
         var token = 123456.ToToken();
 
+        var authenticationConfigureAssist = ServiceProviderAssist.Resolve<AuthenticationConfigureAssist>();
+
         return this.Success(
             new
             {
                 tokenMode = FlagAssist.TokenMode,
                 token,
                 expires = DynamicConfigAssist.GetTokenExpires(),
-                tokenServerDump = GeneralConfigAssist.GetTokenServerDumpSwitch(),
-                tokenParseFromUrlSwitch = GeneralConfigAssist.GetTokenParseFromUrlSwitch(),
-                tokenParseFromCookieSwitch = GeneralConfigAssist.GetTokenParseFromCookieSwitch()
+                tokenServerDump = authenticationConfigureAssist.GetTokenServerDumpSwitch(),
+                tokenParseFromUrlSwitch = authenticationConfigureAssist.GetTokenParseFromUrlSwitch(),
+                tokenParseFromCookieSwitch = authenticationConfigureAssist.GetTokenParseFromCookieSwitch()
             }
         );
     }
@@ -38,15 +41,17 @@ public class TokenAuthController : AreaControllerCore
     {
         var token = HttpContext.GetToken();
 
+        var authenticationConfigureAssist = ServiceProviderAssist.Resolve<AuthenticationConfigureAssist>();
+
         return this.Success(
             new
             {
                 tokenMode = FlagAssist.TokenMode,
                 token,
                 expires = DynamicConfigAssist.GetTokenExpires(),
-                tokenServerDump = GeneralConfigAssist.GetTokenServerDumpSwitch(),
-                tokenParseFromUrlSwitch = GeneralConfigAssist.GetTokenParseFromUrlSwitch(),
-                tokenParseFromCookieSwitch = GeneralConfigAssist.GetTokenParseFromCookieSwitch()
+                tokenServerDump = authenticationConfigureAssist.GetTokenServerDumpSwitch(),
+                tokenParseFromUrlSwitch = authenticationConfigureAssist.GetTokenParseFromUrlSwitch(),
+                tokenParseFromCookieSwitch = authenticationConfigureAssist.GetTokenParseFromCookieSwitch()
             }
         );
     }

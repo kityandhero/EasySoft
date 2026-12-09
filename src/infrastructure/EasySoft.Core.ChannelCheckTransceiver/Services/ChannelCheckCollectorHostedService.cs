@@ -1,5 +1,4 @@
 ﻿using EasySoft.Core.ChannelCheckTransceiver.Collectors;
-using Microsoft.Extensions.Hosting;
 
 namespace EasySoft.Core.ChannelCheckTransceiver.Services;
 

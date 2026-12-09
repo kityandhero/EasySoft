@@ -24,9 +24,9 @@ internal static class WebApplicationBuilderExtensions
             $"{nameof(AddLogServerCore)}."
         );
 
-        builder.AddErrorLogRabbitMQOnlyConsumer<ErrorLogConsumer>();
-        builder.AddGeneralLogRabbitMQOnlyConsumer<GeneralLogConsumer>();
-        builder.AddSqlLogRabbitMQOnlyConsumer<SqlLogConsumer>();
+        builder.AddErrorLogConsumer<ErrorLogConsumer>();
+        builder.AddGeneralLogConsumer<GeneralLogConsumer>();
+        builder.AddSqlLogConsumer<SqlLogConsumer>();
 
         return builder;
     }

@@ -2,7 +2,6 @@
 using EasySoft.Core.SqlLogTransceiver.Assists;
 using EasySoft.Core.SqlLogTransceiver.Consumers;
 using EasySoft.Core.SqlLogTransceiver.Producers;
-using EasySoft.UtilityTools.Standard.Assists;
 using EasySoft.UtilityTools.Standard.Producers;
 
 namespace EasySoft.Core.SqlLogTransceiver.Extensions;
@@ -79,8 +78,8 @@ public static class RabbitMQServiceExtensions
                     child =>
                     {
                         child.Produce<ISqlLogTransitiveMessage>(x => x
-                            .Exchange(GetExchange(configuration), ExchangeType.Direct)
-                            .RoutingKeyProvider((_, _) => GetRoutingKey(configuration))
+                            .Exchange(QueueConfigAssist.GetExchange(configuration), ExchangeType.Direct)
+                            .RoutingKeyProvider((_, _) => QueueConfigAssist.GetRoutingKey(configuration))
                         );
                     }
                 );
@@ -94,7 +93,7 @@ public static class RabbitMQServiceExtensions
 
     /// <summary>
     /// 声明 SqlLog 的消费者与队列绑定。
-    /// 只在负责收消息的服务中调用，引用消费者实现程序集，不引用 RabbitMQRabbitMQInformationCollector。
+    /// 只在负责收消息的服务中调用，引用消费者实现程序集，不引用 RabbitMQInformationCollector。
     /// </summary>
     /// <param name="services">服务集</param>
     /// <param name="configuration">配置集合</param>
@@ -113,8 +112,11 @@ public static class RabbitMQServiceExtensions
                     {
                         child.Consume<ISqlLogTransitiveMessage>(x =>
                             {
-                                x.Queue(GetQueue(configuration))
-                                    .ExchangeBinding(GetExchange(configuration), GetRoutingKey(configuration))
+                                x.Queue(QueueConfigAssist.GetQueue(configuration))
+                                    .ExchangeBinding(
+                                        QueueConfigAssist.GetExchange(configuration),
+                                        QueueConfigAssist.GetRoutingKey(configuration)
+                                    )
                                     .WithConsumer<TSqlLogConsumer>()
                                     .Instances(instances); // 消费端限流：单消费者并发数
                             }
@@ -127,35 +129,5 @@ public static class RabbitMQServiceExtensions
         services.AddTransient<TSqlLogConsumer>();
 
         return services;
-    }
-
-    private static string GetExchange(IConfiguration configuration)
-    {
-        var prefix = SqlLogTransceiverConfigureAssist.GetPrefix(configuration).Value;
-
-        return StringAssist.Join(
-            [prefix, SqlLogTransceiverConfigureAssist.SqlLogMessageExchange],
-            "."
-        );
-    }
-
-    private static string GetRoutingKey(IConfiguration configuration)
-    {
-        var prefix = SqlLogTransceiverConfigureAssist.GetPrefix(configuration).Value;
-
-        return StringAssist.Join(
-            [prefix, SqlLogTransceiverConfigureAssist.SqlLogMessageRoutingKey],
-            "."
-        );
-    }
-
-    private static string GetQueue(IConfiguration configuration)
-    {
-        var prefix = SqlLogTransceiverConfigureAssist.GetPrefix(configuration).Value;
-
-        return StringAssist.Join(
-            [prefix, SqlLogTransceiverConfigureAssist.SqlLogMessageQueue],
-            "."
-        );
     }
 }

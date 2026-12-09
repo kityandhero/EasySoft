@@ -12,6 +12,24 @@ public class ChannelCheckTransceiverConfigureAssist
     #region Fields
 
     /// <summary>
+    /// MemoryQueue
+    /// </summary>
+    internal const string MemoryQueueName = "MemoryQueue";
+
+    /// <summary>
+    /// RabbitMQ
+    /// </summary>
+    internal const string RabbitMQName = "RabbitMQ";
+
+    private static readonly ICollection<string> AvailableNameCollection = new List<string>
+    {
+        MemoryQueueName,
+        RabbitMQName
+    };
+
+    #region ConfigureNode
+
+    /// <summary>
     /// ChannelCheckTransceiverConfigureNode
     /// </summary>
     public const string ChannelCheckTransceiverConfigureNode = "ChannelCheckTransceiver";
@@ -47,6 +65,11 @@ public class ChannelCheckTransceiverConfigureAssist
     public const string UseTransmissionConfigureNode = "UseTransmission";
 
     /// <summary>
+    /// TransmissionWayConfigureNode
+    /// </summary>
+    public const string TransmissionWayConfigureNode = "TransmissionWay";
+
+    /// <summary>
     /// UseLocalRecordConfigureNode
     /// </summary>
     public const string UseLocalRecordConfigureNode = "UseLocalRecord";
@@ -55,6 +78,8 @@ public class ChannelCheckTransceiverConfigureAssist
     /// ChannelCheckPrefix
     /// </summary>
     public const string ChannelCheckPrefix = "Prefix";
+
+    #endregion
 
     #endregion
 
@@ -176,6 +201,53 @@ public class ChannelCheckTransceiverConfigureAssist
 
     #endregion
 
+    #region GetTransmissionWay
+
+    /// <summary>
+    /// 获取传输通道
+    /// </summary>
+    /// <param name="configuration">配置集</param>
+    /// <exception cref="ConfigErrorException">配置异常</exception>
+    public static ConfigValue<string> GetTransmissionWay(IConfiguration configuration)
+    {
+        var node = StringAssist.Join(
+            [
+                ChannelCheckTransceiverConfigureNode,
+                TransmissionWayConfigureNode
+            ],
+            ":"
+        );
+
+        var v = configuration[node] ?? MemoryQueueName;
+
+        var configValue = new ConfigValue<string>
+        {
+            Node = node,
+            Value = v,
+            EffectiveValueDescription = AvailableNameCollection.Join("|")
+        };
+
+        if (!v.In(AvailableNameCollection))
+        {
+            throw new ConfigErrorException(
+                configValue.ToErrorDescription()
+            );
+        }
+
+        return configValue;
+    }
+
+    /// <summary>
+    /// 获取传输通道
+    /// </summary>
+    /// <exception cref="ConfigErrorException">配置异常</exception>
+    public ConfigValue<string> GetTransmissionWay()
+    {
+        return GetTransmissionWay(Configuration);
+    }
+
+    #endregion
+
     #region GetRabbitMQConnectionString
 
     /// <summary>
@@ -259,6 +331,43 @@ public class ChannelCheckTransceiverConfigureAssist
     public ConfigValue<string> GetPrefix()
     {
         return GetPrefix(Configuration);
+    }
+
+    #endregion
+
+    #region GetConfigArrowDescriptionList
+
+    /// <summary>
+    /// 获取 ErrorLogTransceiver RabbitMQ 连接字符串
+    /// </summary>
+    /// <param name="configuration">配置集</param>
+    /// <exception cref="ConfigErrorException">配置异常</exception>
+    public static IList<string> GetConfigArrowDescriptionList(IConfiguration configuration)
+    {
+        var result = new List<string>
+        {
+            GetPrefix(configuration).ToArrowDescription(),
+            GetUseLocalRecord(configuration).ToArrowDescription(),
+            GetUseTransmission(configuration).ToArrowDescription()
+        };
+
+        var useTransmissionConfigValue = GetUseTransmission(configuration);
+
+        if (useTransmissionConfigValue.Value)
+        {
+            var transmissionWayConfigValue = GetTransmissionWay(configuration);
+
+            result.Add(transmissionWayConfigValue.ToArrowDescription());
+
+            if (transmissionWayConfigValue.Value == RabbitMQName)
+            {
+                result.Add(GetRabbitMQConnectionString(configuration).ToArrowDescription());
+            }
+        }
+
+        result.Add();
+
+        return result;
     }
 
     #endregion

@@ -13,6 +13,7 @@
     </ItemGroup>
 
     <ItemGroup>
+        <PackageReference Include="Moq"/>
         <PackageReference Include="SlimMessageBus"/>
         <PackageReference Include="SlimMessageBus.Host"/>
         <PackageReference Include="SlimMessageBus.Host.Interceptor"/>
@@ -20,7 +21,7 @@
         <PackageReference Include="SlimMessageBus.Host.RabbitMQ"/>
         <PackageReference Include="SlimMessageBus.Host.Serialization.Json"/>
     </ItemGroup>
-
+        
     <ItemGroup>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AccessWayTransceiver\EasySoft.Core.AccessWayTransceiver.csproj"/>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AdvanceNLog.AspNetCore\EasySoft.Core.AdvanceNLog.AspNetCore.csproj"/>

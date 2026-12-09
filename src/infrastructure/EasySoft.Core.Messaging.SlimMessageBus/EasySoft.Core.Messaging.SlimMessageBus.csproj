@@ -7,12 +7,13 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <PackageReference Include="Polly"/>
         <PackageReference Include="SlimMessageBus"/>
         <PackageReference Include="SlimMessageBus.Host"/>
         <PackageReference Include="SlimMessageBus.Host.Interceptor"/>
         <PackageReference Include="SlimMessageBus.Host.Serialization.Json"/>
     </ItemGroup>
-
+   
     <ItemGroup>
         <ProjectReference Include="..\EasySoft.Core.Messaging\EasySoft.Core.Messaging.csproj"/>
     </ItemGroup>

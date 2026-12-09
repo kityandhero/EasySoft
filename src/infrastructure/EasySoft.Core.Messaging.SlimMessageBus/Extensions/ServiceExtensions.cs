@@ -5,6 +5,7 @@ using EasySoft.Core.Messaging.SlimMessageBus.Facades;
 using EasySoft.Core.Messaging.SlimMessageBus.Interceptors;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
+using Microsoft.Extensions.Logging;
 
 namespace EasySoft.Core.Messaging.SlimMessageBus.Extensions;
 
@@ -91,9 +92,10 @@ public static class ServiceExtensions
             key,
             (sp, _) =>
             {
+                var logger = sp.GetRequiredService<ILogger<MessageBusOutboundAdapter>>();
                 var bus = sp.GetRequiredService<IMessageBus>();
 
-                return new MessageBusOutboundAdapter(bus);
+                return new MessageBusOutboundAdapter(logger,  bus);
             }
         );
 

@@ -134,11 +134,11 @@ public static class WebApplicationBuilderExtensions
         // 核心集成
         // builder.AddAdvanceMiniProfile();
 
-        builder.AddGeneralLogRabbitMQOnlyProducer();
+        builder.AddGeneralLogCollector();
 
-        builder.AddErrorLogRabbitMQOnlyProducer();
+        builder.AddErrorLogCollector();
 
-        builder.AddSqlLogRabbitMQOnlyProducer();
+        builder.AddSqlLogCollector();
 
         // builder.AddAdvanceCap();
 

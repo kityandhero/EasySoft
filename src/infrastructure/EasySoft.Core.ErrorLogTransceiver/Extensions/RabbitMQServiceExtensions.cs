@@ -2,7 +2,6 @@
 using EasySoft.Core.ErrorLogTransceiver.Consumers;
 using EasySoft.Core.ErrorLogTransceiver.Producers;
 using EasySoft.Core.Messaging.SlimMessageBus.Extensions;
-using EasySoft.UtilityTools.Standard.Assists;
 using EasySoft.UtilityTools.Standard.Producers;
 
 namespace EasySoft.Core.ErrorLogTransceiver.Extensions;
@@ -79,8 +78,8 @@ internal static class RabbitMQServiceExtensions
                     child =>
                     {
                         child.Produce<IErrorLogTransitiveMessage>(x => x
-                            .Exchange(GetExchange(configuration), ExchangeType.Direct)
-                            .RoutingKeyProvider((_, _) => GetRoutingKey(configuration))
+                            .Exchange(QueueConfigAssist.GetExchange(configuration), ExchangeType.Direct)
+                            .RoutingKeyProvider((_, _) => QueueConfigAssist.GetRoutingKey(configuration))
                         );
                     }
                 );
@@ -94,7 +93,7 @@ internal static class RabbitMQServiceExtensions
 
     /// <summary>
     /// 声明 ErrorLog 的消费者与队列绑定。
-    /// 只在负责收消息的服务中调用，引用消费者实现程序集，不引用 RabbitMQRabbitMQInformationCollector。
+    /// 只在负责收消息的服务中调用，引用消费者实现程序集，不引用 RabbitMQInformationCollector。
     /// </summary>
     /// <param name="services">服务集</param>
     /// <param name="configuration">配置集合</param>
@@ -113,8 +112,11 @@ internal static class RabbitMQServiceExtensions
                     {
                         child.Consume<IErrorLogTransitiveMessage>(x =>
                             {
-                                x.Queue(GetQueue(configuration))
-                                    .ExchangeBinding(GetExchange(configuration), GetRoutingKey(configuration))
+                                x.Queue(QueueConfigAssist.GetQueue(configuration))
+                                    .ExchangeBinding(
+                                        QueueConfigAssist.GetExchange(configuration),
+                                        QueueConfigAssist.GetRoutingKey(configuration)
+                                    )
                                     .WithConsumer<TErrorLogConsumer>()
                                     .Instances(instances); // 消费端限流：单消费者并发数
                             }
@@ -127,35 +129,5 @@ internal static class RabbitMQServiceExtensions
         services.AddTransient<TErrorLogConsumer>();
 
         return services;
-    }
-
-    private static string GetExchange(IConfiguration configuration)
-    {
-        var prefix = ErrorLogTransceiverConfigureAssist.GetPrefix(configuration).Value;
-
-        return StringAssist.Join(
-            [prefix, ErrorLogTransceiverConfigureAssist.ErrorLogMessageExchange],
-            "."
-        );
-    }
-
-    private static string GetRoutingKey(IConfiguration configuration)
-    {
-        var prefix = ErrorLogTransceiverConfigureAssist.GetPrefix(configuration).Value;
-
-        return StringAssist.Join(
-            [prefix, ErrorLogTransceiverConfigureAssist.ErrorLogMessageRoutingKey],
-            "."
-        );
-    }
-
-    private static string GetQueue(IConfiguration configuration)
-    {
-        var prefix = ErrorLogTransceiverConfigureAssist.GetPrefix(configuration).Value;
-
-        return StringAssist.Join(
-            [prefix, ErrorLogTransceiverConfigureAssist.ErrorLogMessageQueue],
-            "."
-        );
     }
 }

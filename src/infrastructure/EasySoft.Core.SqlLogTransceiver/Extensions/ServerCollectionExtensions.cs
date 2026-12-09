@@ -3,7 +3,6 @@ using EasySoft.Core.SqlLogTransceiver.Assists;
 using EasySoft.Core.SqlLogTransceiver.Collectors;
 using EasySoft.Core.SqlLogTransceiver.Services;
 using EasySoft.UtilityTools.Standard.Producers;
-using Microsoft.Extensions.Hosting;
 
 namespace EasySoft.Core.SqlLogTransceiver.Extensions;
 

@@ -10,7 +10,7 @@ public class StartUpConfigure : IStartUpConfigure
     /// <summary>
     /// Init
     /// </summary>
-    public void Init()
+    public void Init(IConfiguration configuration)
     {
         AppSecurityServerAssist.Init(true);
 

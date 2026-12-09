@@ -22,7 +22,7 @@ internal static class WebApplicationBuilderExtensions
             $"{nameof(AddPermissionServerCore)}."
         );
 
-        builder.AddAccessWayRabbitMQOnlyConsumer<AccessWayExchangeSubscriber>();
+        builder.AddAccessWayConsumer<AccessWayExchangeSubscriber>();
 
         return builder;
     }

@@ -8,5 +8,5 @@ public interface IStartUpConfigure
     /// <summary>
     /// Init
     /// </summary>
-    void Init();
+    void Init(IConfiguration configuration);
 }

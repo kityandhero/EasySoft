@@ -3,8 +3,6 @@
 global using DotNetCore.CAP;
 global using EasySoft.Core.AuthenticationCore.Attributes;
 global using EasySoft.Core.AuthenticationCore.ExtensionMethods;
-global using EasySoft.Core.Cap.ExtensionMethods;
-global using EasySoft.Core.Config.ConfigAssist;
 global using EasySoft.Core.Data.Transactions;
 global using EasySoft.Core.EventBus.ExtensionMethods;
 global using EasySoft.Core.EventBus.Trackers;

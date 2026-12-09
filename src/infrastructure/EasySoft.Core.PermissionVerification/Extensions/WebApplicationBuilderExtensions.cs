@@ -15,7 +15,7 @@ using EasySoft.UtilityTools.Core.Startup;
 namespace EasySoft.Core.PermissionVerification.Extensions;
 
 /// <summary>
-/// WebApplicationBuilderExtensions
+/// HostApplicationBuilderExtensions
 /// </summary>
 public static class WebApplicationBuilderExtensions
 {
@@ -45,7 +45,7 @@ public static class WebApplicationBuilderExtensions
 
         builder.AddPermissionObserverInjection<TPermissionObserver>();
 
-        builder.AddAccessWayRabbitMQOnlyProducer();
+        builder.AddAccessWayCollector();
 
         builder.Services.TryAddSingleton(new ProxyGenerator());
 

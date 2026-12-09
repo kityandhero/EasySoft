@@ -3,7 +3,6 @@ using EasySoft.Core.ChannelCheckTransceiver.Assists;
 using EasySoft.Core.ChannelCheckTransceiver.Collectors;
 using EasySoft.Core.ChannelCheckTransceiver.Services;
 using EasySoft.UtilityTools.Standard.Producers;
-using Microsoft.Extensions.Hosting;
 
 namespace EasySoft.Core.ChannelCheckTransceiver.Extensions;
 
@@ -33,7 +32,7 @@ internal static class ServerCollectionExtensions
                 {
                     PathTemplate = "records/channel_check_logs/{Date:yyyyMMdd}.log",
                     MaxDirectorySizeBytes = 10L * 1024 * 1024
-                };  
+                };
 
                 action?.Invoke(options);
 

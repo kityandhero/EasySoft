@@ -1,4 +1,5 @@
-﻿using EasySoft.Core.Web.Framework.Kernel.ExtensionMethods;
+﻿using EasySoft.Core.AuthenticationCore.Assists;
+using EasySoft.Core.Web.Framework.Kernel.ExtensionMethods;
 using EasySoft.UtilityTools.AspNetCore.Extensions;
 
 namespace EasySoft.Simple.Tradition.Client.WebApi.Areas.AuthTest.Controllers;
@@ -9,13 +10,19 @@ namespace EasySoft.Simple.Tradition.Client.WebApi.Areas.AuthTest.Controllers;
 public class EntranceController : AreaControllerCore
 {
     private readonly IUserService _userService;
+    private readonly AuthenticationConfigureAssist _authenticationConfigureAssist;
 
     /// <summary>
     /// EntranceController
     /// </summary>
+    /// <param name="authenticationConfigureAssist"></param>
     /// <param name="userService"></param>
-    public EntranceController(IUserService userService)
+    public EntranceController(
+        AuthenticationConfigureAssist authenticationConfigureAssist,
+        IUserService userService
+    )
     {
+        _authenticationConfigureAssist = authenticationConfigureAssist;
         _userService = userService;
     }
 
@@ -66,7 +73,7 @@ public class EntranceController : AreaControllerCore
 
         if (token != null)
         {
-            this.SetCookie(GeneralConfigAssist.GetTokenName(), token);
+            this.SetCookie(_authenticationConfigureAssist.GetTokenName().Value, token);
         }
 
         return Content("sign in success");
@@ -81,7 +88,7 @@ public class EntranceController : AreaControllerCore
     {
         var token = this.GetToken();
 
-        this.SetCookie(GeneralConfigAssist.GetTokenName(), token);
+        this.SetCookie(_authenticationConfigureAssist.GetTokenName().Value, token);
 
         return Content($"token:{token}");
     }
