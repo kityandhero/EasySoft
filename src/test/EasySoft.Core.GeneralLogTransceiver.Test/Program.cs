@@ -4,8 +4,12 @@ using EasySoft.Core.AdvanceNLog.AspNetCore.ExtensionMethods;
 using EasySoft.Core.ChannelCheckTransceiver.Extensions;
 using EasySoft.Core.ErrorLogTransceiver.Collectors;
 using EasySoft.Core.ErrorLogTransceiver.Extensions;
+using EasySoft.Core.GeneralLogTransceiver.Collectors;
+using EasySoft.Core.GeneralLogTransceiver.Extensions;
 using EasySoft.Core.GeneralLogTransceiver.Test;
 using EasySoft.Core.Messaging.SlimMessageBus.Extensions;
+using EasySoft.Core.SqlLogTransceiver.Collectors;
+using EasySoft.Core.SqlLogTransceiver.Extensions;
 using EasySoft.UtilityTools.Core.Assists;
 using EasySoft.UtilityTools.Core.Channels;
 using EasySoft.UtilityTools.Core.Extensions;
@@ -25,15 +29,21 @@ builder.AddAdvanceNLog();
 
 builder.Services.AddKernelMessagingWithJson();
 
-// builder.AddAccessWayProducer();
+builder.AddAccessWayTransceiverCore();
+builder.AddAccessWayCollector();
+builder.AddAccessWayConsumer<CustomAccessWayConsumer>();
 
-// builder.AddAccessWayRabbitMQTransceiver<CustomAccessWayConsumer>();
-
-// builder.AddGeneralLogCollector();
+builder.AddGeneralLogTransceiverCore();
+builder.AddGeneralLogCollector();
+builder.AddGeneralLogConsumer<CustomGeneralLogConsumer>();
 
 builder.AddErrorLogTransceiverCore();
 builder.AddErrorLogCollector();
-builder.AddErrorLogConsumer<ErrorLogConsumer>();
+builder.AddErrorLogConsumer<CustomErrorLogConsumer>();
+
+builder.AddSqlLogTransceiverCore();
+builder.AddSqlLogCollector();
+builder.AddSqlLogConsumer<CustomSqlLogConsumer>();
 
 // builder.AddSqlLogRabbitMQOnlyProducer();
 
@@ -47,7 +57,10 @@ LoggerAssist.SetLogger(app.Logger);
 
 #region RabbitMQ Test Producer
 
-var collector = app.Services.GetRequiredService<ErrorLogCollector>();
+var accessWayCollector = app.Services.GetRequiredService<AccessWayCollector>();
+var generalCollector = app.Services.GetRequiredService<GeneralLogCollector>();
+var errorLogCollector = app.Services.GetRequiredService<ErrorLogCollector>();
+var sqlLogCollector = app.Services.GetRequiredService<SqlLogCollector>();
 
 app.Lifetime.ApplicationStarted.Register(() =>
     {
@@ -57,28 +70,45 @@ app.Lifetime.ApplicationStarted.Register(() =>
 
                 for (var i = 0; i < 100; i++)
                 {
-                    collector.Publish(
+                    accessWayCollector.Publish(
+                        new AccessWayTransitiveMessage
+                        {
+                            GuidTag = $"test-access-way-{i}"
+                        }
+                    );
+
+                    generalCollector.Publish(
+                        new GeneralLogTransitiveMessage
+                        {
+                            Message = $"test-general-{i}"
+                        }
+                    );
+
+                    errorLogCollector.Publish(
                         new ErrorLogTransitiveMessage
                         {
                             Message = $"test-error-{i}"
+                        }
+                    );
 
-                            // Channel = $"test-channel-{i}"
-
-                            // GuidTag = $"test-access_way-{i}"
+                    sqlLogCollector.Publish(
+                        new SqlLogTransitiveMessage
+                        {
+                            CommandString = $"test-sql-{i}"
                         }
                     );
                 }
 
                 app.Logger.LogAdvanceInfo(
-                    $"MainQueued: {collector.GetMetrics().MainQueued.ToString()}"
+                    $"MainQueued: {errorLogCollector.GetMetrics().MainQueued.ToString()}"
                 );
 
                 app.Logger.LogAdvanceInfo(
-                    $"FileSink: {collector.GetMetrics().FileSink.CurrentQueued.ToString()}"
+                    $"FileSink: {errorLogCollector.GetMetrics().FileSink.CurrentQueued.ToString()}"
                 );
 
                 app.Logger.LogAdvanceInfo(
-                    $"TransferSink: {collector.GetMetrics().TransferSink.CurrentQueued.ToString()}"
+                    $"TransferSink: {errorLogCollector.GetMetrics().TransferSink.CurrentQueued.ToString()}"
                 );
 
                 app.Logger.LogAdvanceInfo("[Test] 100条已投递，等待3秒让消费落盘...");

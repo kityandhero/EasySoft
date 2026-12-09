@@ -276,7 +276,7 @@ public class ErrorLogTransceiverConfigureAssist
         {
             Node = node,
             Value = v,
-            EffectiveValueDescription = "开启情况下，需要配置 RabbitMQ 连接字符串"
+            EffectiveValueDescription = ""
         };
 
         if (useTransmissionConfigValue.Value && string.IsNullOrWhiteSpace(v))

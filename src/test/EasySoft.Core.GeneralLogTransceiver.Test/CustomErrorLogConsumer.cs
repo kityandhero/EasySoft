@@ -5,9 +5,9 @@ using EasySoft.UtilityTools.Standard.Interfaces;
 namespace EasySoft.Core.GeneralLogTransceiver.Test;
 
 /// <summary>
-/// ErrorLogConsumer
+/// CustomErrorLogConsumer
 /// </summary>
-public class ErrorLogConsumer : BaseErrorLogConsumer
+public class CustomErrorLogConsumer : BaseErrorLogConsumer
 {
     public override Task OnHandle(IErrorLogTransitiveMessage transitiveMessage, CancellationToken cancellationToken)
     {
