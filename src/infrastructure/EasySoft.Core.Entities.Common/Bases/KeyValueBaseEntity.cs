@@ -1,4 +1,7 @@
-﻿namespace EasySoft.Core.Entities.Common.Bases;
+﻿using EasySoft.Core.Dapper.Base;
+using EasySoft.UtilityTools.Standard.Attributes;
+
+namespace EasySoft.Core.Entities.Common.Bases;
 
 public abstract class KeyValueBaseEntity<T> : AbstractFunctionEntity<T> where T : BaseEntity<T>
 {

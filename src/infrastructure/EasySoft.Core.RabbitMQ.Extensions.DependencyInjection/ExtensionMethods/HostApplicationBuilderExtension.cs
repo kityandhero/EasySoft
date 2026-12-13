@@ -1,5 +1,4 @@
-﻿using EasySoft.Core.Config.ConfigAssist;
-using EasySoft.Core.RabbitMQ.Channels;
+﻿using EasySoft.Core.RabbitMQ.Channels;
 using EasySoft.Core.RabbitMQ.Connections;
 using EasySoft.Core.RabbitMQ.Producers;
 using EasySoft.UtilityTools.Core.Assists;
@@ -13,7 +12,13 @@ public static class HostApplicationBuilderExtension
 
     internal static IHostApplicationBuilder AddAdvanceRabbitMQ(
         this IHostApplicationBuilder builder,
-        string clientProvidedName
+        string clientProvidedName,
+        string hostName,
+        string virtualHost,
+        string userName,
+        string password,
+        int port,
+        long connectionTimeout
     )
     {
         if (builder.HasRegistered(UniqueIdentifierAddAdvanceRabbitMQ))
@@ -30,18 +35,18 @@ public static class HostApplicationBuilderExtension
                 var factory = new ConnectionFactory
                 {
                     ClientProvidedName = clientProvidedName,
-                    HostName = RabbitMQConfigAssist.GetHostName(),
-                    VirtualHost = RabbitMQConfigAssist.GetVirtualHost(),
-                    UserName = RabbitMQConfigAssist.GetUserName(),
-                    Password = RabbitMQConfigAssist.GetPassword(),
-                    Port = RabbitMQConfigAssist.GetPort(),
+                    HostName = hostName,
+                    VirtualHost = virtualHost,
+                    UserName = userName,
+                    Password = password,
+                    Port = port,
 
                     //Rabbitmq集群必需加这两个参数
                     AutomaticRecoveryEnabled = true,
 
                     //TopologyRecoveryEnabled=true
 
-                    RequestedConnectionTimeout = new TimeSpan(RabbitMQConfigAssist.GetConnectionTimeout())
+                    RequestedConnectionTimeout = new TimeSpan(connectionTimeout)
                 };
 
                 return factory;

@@ -1,4 +1,6 @@
-﻿namespace EasySoft.Core.Dapper.Interfaces;
+﻿using EasySoft.UtilityTools.Standard.Enums;
+
+namespace EasySoft.Core.Dapper.Interfaces;
 
 public interface IMapperTransaction : IDisposable
 {

@@ -1,4 +1,6 @@
-﻿namespace EasySoft.Core.AccessWayTransceiver.Consumers;
+﻿using EasySoft.UtilityTools.Standard.Interfaces;
+
+namespace EasySoft.Core.AccessWayTransceiver.Consumers;
 
 /// <inheritdoc />
 public abstract class BaseAccessWayConsumer : IAccessWayConsumer

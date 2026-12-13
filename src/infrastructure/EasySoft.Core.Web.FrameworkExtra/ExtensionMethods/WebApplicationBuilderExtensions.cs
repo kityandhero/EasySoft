@@ -1,5 +1,5 @@
-﻿using EasySoft.Core.AdvanceNLog.Assists;
-using EasySoft.Core.AdvanceNLog.Utils;
+﻿using EasySoft.Core.AdvanceNLog.Abstractions.Assists;
+using EasySoft.Core.AdvanceNLog.Abstractions.Utils;
 using EasySoft.Core.Config.ConfigAssist;
 using EasySoft.UtilityTools.Core.Assists;
 using EasySoft.UtilityTools.Core.Extensions;

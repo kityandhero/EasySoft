@@ -8,7 +8,7 @@ public static class SuperConstCollection
     /// <summary>
     /// SuperAdministrator
     /// </summary>
-    public const string SuperAdministrator = "sa";
+    public const string SuperAdministrator = "SuperAdministrator";
 
     /// <summary>
     /// SuperAdministratorId

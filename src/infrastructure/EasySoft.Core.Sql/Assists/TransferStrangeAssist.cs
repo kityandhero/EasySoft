@@ -73,7 +73,7 @@ public static class TransferStrangeAssist
         out PropertyInfo propertyInfo
     )
     {
-        dynamic? me;
+        dynamic me;
 
         if (propertyLambda.Body.NodeType == ExpressionType.MemberAccess)
         {

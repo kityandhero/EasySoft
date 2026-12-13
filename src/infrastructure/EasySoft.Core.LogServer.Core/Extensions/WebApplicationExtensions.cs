@@ -1,5 +1,6 @@
 ﻿using EasySoft.UtilityTools.AspNetCore.Configures;
 using EasySoft.UtilityTools.Core.Assists;
+using EasySoft.UtilityTools.Standard.Collector;
 using EasySoft.UtilityTools.Standard.Producers;
 
 namespace EasySoft.Core.LogServer.Core.Extensions;
@@ -28,10 +29,14 @@ public static class WebApplicationExtensions
         this WebApplication application
     )
     {
-        var applicationConfigureAssist = ServiceProviderAssist.Resolve<ApplicationConfigureAssist>();
+        var errorLogCollector = ServiceProviderAssist.Resolve<IErrorLogCollector>();
 
-        if (!applicationConfigureAssist.GetUseErrorLogTransceiver().Value)
+        if (errorLogCollector == null)
         {
+            var logger = LoggerAssist.GetLogger();
+
+            logger.LogWarning("ErrorLog collector not exist!");
+
             return application;
         }
 

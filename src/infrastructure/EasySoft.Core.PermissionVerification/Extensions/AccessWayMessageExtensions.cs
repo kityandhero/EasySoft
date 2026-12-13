@@ -10,7 +10,7 @@ public static class AccessWayMessageExtensions
     /// <summary>
     /// ToAccessWayTransitiveMessage
     /// </summary>
-    /// <param name="accessWayTransitive
+    /// <param name="accessWayTransitive"></param>
     /// <returns></returns>
     public static AccessWayModel ToAccessWayModel(
         this IAccessWayTransitiveMessage accessWayTransitive

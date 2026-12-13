@@ -1,4 +1,7 @@
 ﻿using EasySoft.UtilityTools.Core.Assists;
+using EasySoft.Core.Dapper.Common;
+using EasySoft.Core.Dapper.Interfaces;
+using EasySoft.UtilityTools.Standard.Assists;
 
 namespace EasySoft.Core.Dapper.Elegant;
 

@@ -13,6 +13,7 @@
     <ItemGroup>
         <PackageReference Include="MiniProfiler.AspNetCore"/>
         <PackageReference Include="MiniProfiler.AspNetCore.Mvc"/>
+        <PackageReference Include="MiniProfiler.EntityFrameworkCore"/>
     </ItemGroup>
 
     <ItemGroup>

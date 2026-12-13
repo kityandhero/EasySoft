@@ -158,7 +158,7 @@ public class Condition<T> where T : new()
     /// <param name="type"></param>
     /// <returns></returns>
     /// <exception cref="Exception"></exception>
-    public string TransferExpression(out Type? type)
+    public string TransferExpression(out Type type)
     {
         if (ColumnTransferMode == ColumnTransferMode.ContainTableName)
         {

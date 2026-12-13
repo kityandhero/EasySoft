@@ -3,6 +3,7 @@ using EasySoft.Core.AccessWayTransceiver.Consumers;
 using EasySoft.Core.AccessWayTransceiver.Producers;
 using EasySoft.Core.Messaging.SlimMessageBus.Extensions;
 using EasySoft.UtilityTools.Standard.Producers;
+using EasySoft.UtilityTools.Standard.Interfaces;
 
 namespace EasySoft.Core.AccessWayTransceiver.Extensions;
 

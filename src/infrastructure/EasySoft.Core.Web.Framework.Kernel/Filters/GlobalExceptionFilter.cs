@@ -2,10 +2,10 @@
 using EasySoft.UtilityTools.AspNetCore.Results.Implements;
 using EasySoft.UtilityTools.Core.Assists;
 using EasySoft.UtilityTools.Standard.Assists;
+using EasySoft.UtilityTools.Standard.Collector;
 using EasySoft.UtilityTools.Standard.Enums;
 using EasySoft.UtilityTools.Standard.Exceptions;
 using EasySoft.UtilityTools.Standard.Extensions;
-using EasySoft.UtilityTools.Standard.Producers;
 
 namespace EasySoft.Core.Web.Framework.Kernel.Filters;
 
@@ -77,21 +77,24 @@ public class GlobalExceptionFilter : IExceptionFilter
             result.Data = context.Exception.StackTrace;
         }
 
-        var applicationConfigureAssist = ServiceProviderAssist.Resolve<ApplicationConfigureAssist>();
+        var errorLogCollector = ServiceProviderAssist.Resolve<IErrorLogCollector>();
 
-        var transmissionErrorConfigValue = applicationConfigureAssist.GetUseErrorLogTransceiver();
-
-        if (transmissionErrorConfigValue.Value)
+        if (errorLogCollector != null)
         {
-            var errorLogProducer = ServiceProviderAssist.Resolve<IErrorLogProducer>();
-
             var requestInfo = context.HttpContext.BuildRequestInfo();
 
-            errorLogProducer.SendAsync(
-                context.Exception,
-                0,
-                requestInfo
-            );
+            ServiceProviderAssist.Resolve<IErrorLogCollector>()
+                .Publish(
+                    context.Exception,
+                    0,
+                    requestInfo
+                );
+        }
+        else
+        {
+            var logger = LoggerAssist.GetLogger();
+
+            logger.LogWarning("ErrorLog collector not exist!");
         }
 
         context.Result = new JsonResult(

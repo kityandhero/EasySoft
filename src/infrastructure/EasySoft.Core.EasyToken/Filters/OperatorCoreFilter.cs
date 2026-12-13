@@ -2,7 +2,14 @@
 using EasySoft.Core.EasyToken.AccessControl;
 using EasySoft.UtilityTools.AspNetCore.Extensions;
 using EasySoft.UtilityTools.AspNetCore.Results.Implements;
-using EasySoft.UtilityTools.Standard.Producers;
+using EasySoft.Core.AuthenticationCore.Attributes;
+using EasySoft.Core.AuthenticationCore.ExtensionMethods;
+using EasySoft.Core.AuthenticationCore.Filters;
+using EasySoft.Core.AuthenticationCore.Operators;
+using EasySoft.UtilityTools.Core.Assists;
+using EasySoft.UtilityTools.Standard.Collector;
+using EasySoft.UtilityTools.Standard.Enums;
+using EasySoft.UtilityTools.Standard.Extensions;
 
 namespace EasySoft.Core.EasyToken.Filters;
 
@@ -52,18 +59,22 @@ public abstract class OperatorCoreFilter : IOperatorAuthorizationFilter
             }
             catch (Exception e)
             {
-                var applicationConfigureAssist = ServiceProviderAssist.Resolve<ApplicationConfigureAssist>();
+                var errorLogCollector = ServiceProviderAssist.Resolve<IErrorLogCollector>();
 
-                var transmissionErrorConfigValue = applicationConfigureAssist.GetUseErrorLogTransceiver();
-
-                if (!transmissionErrorConfigValue.Value)
+                if (errorLogCollector != null)
                 {
-                    ServiceProviderAssist.Resolve<IErrorLogProducer>()
-                        .SendAsync(
+                    ServiceProviderAssist.Resolve<IErrorLogCollector>()
+                        .Publish(
                             e,
                             0,
                             filterContext.HttpContext.BuildRequestInfo()
                         );
+                }
+                else
+                {
+                    var logger = LoggerAssist.GetLogger();
+
+                    logger?.LogWarning("ErrorLog collector not exist!");
                 }
 
                 filterContext.Result = new ApiResult(
@@ -103,18 +114,22 @@ public abstract class OperatorCoreFilter : IOperatorAuthorizationFilter
         }
         catch (Exception e)
         {
-            var applicationConfigureAssist = ServiceProviderAssist.Resolve<ApplicationConfigureAssist>();
+            var errorLogCollector = ServiceProviderAssist.Resolve<IErrorLogCollector>();
 
-            var transmissionErrorConfigValue = applicationConfigureAssist.GetUseErrorLogTransceiver();
-
-            if (!transmissionErrorConfigValue.Value)
+            if (errorLogCollector != null)
             {
-                ServiceProviderAssist.Resolve<IErrorLogProducer>()
-                    .SendAsync(
+                ServiceProviderAssist.Resolve<IErrorLogCollector>()
+                    .Publish(
                         e,
                         0,
                         filterContext.HttpContext.BuildRequestInfo()
                     );
+            }
+            else
+            {
+                var logger = LoggerAssist.GetLogger();
+
+                logger?.LogWarning("ErrorLog collector not exist!");
             }
 
             filterContext.Result = new ApiResult(

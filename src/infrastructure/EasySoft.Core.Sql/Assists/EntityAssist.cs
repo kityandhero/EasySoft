@@ -58,7 +58,7 @@ public static class EntityAssist
                 throw new ArgumentException("Cannot analyze type get name ");
             }
 
-            dynamic? me = cov.Operand as MemberExpression;
+            dynamic me = cov.Operand as MemberExpression;
 
             if (me == null)
             {

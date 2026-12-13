@@ -1,4 +1,6 @@
-﻿namespace EasySoft.Core.Dapper.Elegant.Configure;
+﻿using EasySoft.Core.CacheCore.interfaces;
+
+namespace EasySoft.Core.Dapper.Elegant.Configure;
 
 public static class DapperElegantConfigurator
 {

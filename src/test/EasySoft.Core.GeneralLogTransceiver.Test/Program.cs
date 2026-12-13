@@ -1,7 +1,6 @@
 ﻿using EasySoft.Core.AccessWayTransceiver.Collectors;
 using EasySoft.Core.AccessWayTransceiver.Extensions;
 using EasySoft.Core.AdvanceNLog.AspNetCore.ExtensionMethods;
-using EasySoft.Core.ChannelCheckTransceiver.Extensions;
 using EasySoft.Core.ErrorLogTransceiver.Collectors;
 using EasySoft.Core.ErrorLogTransceiver.Extensions;
 using EasySoft.Core.GeneralLogTransceiver.Collectors;
@@ -23,7 +22,7 @@ builder.Services.AddSingleton<IApplicationChannel>(
 
 HostEnvironmentAssist.SetEnvironment(builder.Environment);
 
-builder.AddAdvanceNLog();
+builder.AddAdvanceNLogWeb(); 
 
 #region RabbitMQ Build
 

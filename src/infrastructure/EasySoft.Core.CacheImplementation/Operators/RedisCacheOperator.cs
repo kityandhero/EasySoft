@@ -1,8 +1,7 @@
-﻿using System.Collections;
-using System.Text.RegularExpressions;
-using EasySoft.Core.CacheCore.Assists;
+﻿using EasySoft.Core.CacheCore.Assists;
 using EasySoft.Core.CacheImplementation.Operators.Bases;
 using EasySoft.Core.CacheImplementation.Providers;
+using EasySoft.UtilityTools.Standard.Assists;
 
 namespace EasySoft.Core.CacheImplementation.Operators;
 

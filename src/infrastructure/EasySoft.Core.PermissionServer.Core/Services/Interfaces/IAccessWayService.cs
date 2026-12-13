@@ -18,7 +18,7 @@ public interface IAccessWayService : IBusinessService
     /// <summary>
     /// SaveAccessWayModelAsync
     /// </summary>
-    /// <param name="accessWayTransitiveMessage
+    /// <param name="accessWayTransitiveMessage"></param>
     /// <returns></returns>
     Task SaveAccessWayAsync(IAccessWayTransitiveMessage accessWayTransitiveMessage);
 }

@@ -1,4 +1,5 @@
 ﻿using EasySoft.UtilityTools.Core.Results.Implements;
+using EasySoft.UtilityTools.Standard.DataTransferObjects;
 
 namespace EasySoft.Core.AppSecurityVerification.Clients;
 

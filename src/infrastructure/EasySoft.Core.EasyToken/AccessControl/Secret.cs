@@ -1,4 +1,8 @@
-﻿namespace EasySoft.Core.EasyToken.AccessControl;
+﻿using EasySoft.UtilityTools.Standard;
+using EasySoft.UtilityTools.Standard.Media.Image;
+using EasySoft.UtilityTools.Standard.Securities.Encryption;
+
+namespace EasySoft.Core.EasyToken.AccessControl;
 
 public class Secret : ISecret
 {
@@ -11,7 +15,10 @@ public class Secret : ISecret
 
     public string Encrypt(string source)
     {
-        if (string.IsNullOrWhiteSpace(source)) throw new Exception("空字符串不允许加密");
+        if (string.IsNullOrWhiteSpace(source))
+        {
+            throw new Exception("空字符串不允许加密");
+        }
 
         var c = new Captcha { LetterCount = 4 };
 
@@ -35,7 +42,10 @@ public class Secret : ISecret
 
     public string EncryptWithExpirationTime(string source, DateTime expirationTime)
     {
-        if (string.IsNullOrWhiteSpace(source)) throw new Exception("空字符串不允许加密");
+        if (string.IsNullOrWhiteSpace(source))
+        {
+            throw new Exception("空字符串不允许加密");
+        }
 
         var c = new Captcha { LetterCount = 4 };
 
@@ -55,7 +65,10 @@ public class Secret : ISecret
     {
         var result = "";
 
-        if (string.IsNullOrWhiteSpace(target)) return result;
+        if (string.IsNullOrWhiteSpace(target))
+        {
+            return result;
+        }
 
         target = target.Replace("%25", "%").Replace("%40", "@");
         target = target.Replace("-", "+").Replace("@", "/");
@@ -66,7 +79,10 @@ public class Secret : ISecret
         {
             var complement = 4 - residue;
 
-            for (var i = 0; i < complement; i++) target += "=";
+            for (var i = 0; i < complement; i++)
+            {
+                target += "=";
+            }
         }
 
         result = DesAssist.Decrypt(target, SecretOptions.GetKey());
@@ -78,7 +94,11 @@ public class Secret : ISecret
 
     public string DecryptWithExpirationTime(string target, out bool expired)
     {
-        return DecryptWithExpirationTime(target, out expired, out _);
+        return DecryptWithExpirationTime(
+            target,
+            out expired,
+            out _
+        );
     }
 
     public string DecryptWithExpirationTime(string target, out bool expired, out DateTime time)
@@ -87,7 +107,10 @@ public class Secret : ISecret
         time = DateTime.Now.AddDays(-1);
 
         expired = false;
-        if (string.IsNullOrWhiteSpace(target)) return result;
+        if (string.IsNullOrWhiteSpace(target))
+        {
+            return result;
+        }
 
         target = target.Replace("%25", "%").Replace("%40", "@");
         target = target.Replace("-", "+").Replace("@", "/");
@@ -98,7 +121,10 @@ public class Secret : ISecret
         {
             var complement = 4 - residue;
 
-            for (var i = 0; i < complement; i++) target += "=";
+            for (var i = 0; i < complement; i++)
+            {
+                target += "=";
+            }
         }
 
         result = DesAssist.Decrypt(target, SecretOptions.GetKey());
@@ -109,7 +135,10 @@ public class Secret : ISecret
 
         if (DateTime.TryParse(timeString, out time))
         {
-            if (time.Subtract(DateTime.Now).Milliseconds < 0) expired = true;
+            if (time.Subtract(DateTime.Now).Milliseconds < 0)
+            {
+                expired = true;
+            }
         }
         else
         {

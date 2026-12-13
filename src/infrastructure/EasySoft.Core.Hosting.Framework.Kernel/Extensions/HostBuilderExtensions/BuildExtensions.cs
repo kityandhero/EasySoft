@@ -1,12 +1,11 @@
 ﻿using EasySoft.UtilityTools.Core.Assists;
-using Microsoft.Extensions.Logging;
 
 namespace EasySoft.Core.Hosting.Framework.Kernel.Extensions.HostBuilderExtensions;
 
 public static class BuildExtensions
 {
     public static IHost BuildHost(
-        this IHostBuilder builder
+        this HostApplicationBuilder builder
     )
     {
         var host = builder.Build();

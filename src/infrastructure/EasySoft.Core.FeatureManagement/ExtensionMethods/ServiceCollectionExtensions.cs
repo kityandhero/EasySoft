@@ -10,7 +10,7 @@ public static class ServiceCollectionExtensions
     /// </remarks>
     public static IServiceCollection AddAdvanceFeatureManagement(
         this IServiceCollection serviceCollection,
-        Action<IFeatureManagementBuilder>? action = null
+        Action<IFeatureManagementBuilder> action = null
     )
     {
         var builder = serviceCollection.AddFeatureManagement();
@@ -29,7 +29,7 @@ public static class ServiceCollectionExtensions
     public static IServiceCollection AddAdvanceFeatureManagement(
         this IServiceCollection serviceCollection,
         IConfiguration configuration,
-        Action<IFeatureManagementBuilder>? action = null
+        Action<IFeatureManagementBuilder> action = null
     )
     {
         var builder = serviceCollection.AddFeatureManagement(configuration);

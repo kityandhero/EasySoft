@@ -1,4 +1,4 @@
-﻿using EasySoft.Core.AdvanceNLog.ExtensionMethods;
+﻿using EasySoft.Core.AdvanceNLog.Abstractions.ExtensionMethods;
 using EasySoft.Core.CacheCore.ExtensionMethods;
 using EasySoft.Core.CacheImplementation.ExtensionMethods;
 using EasySoft.Core.Mapster.ExtensionMethods;

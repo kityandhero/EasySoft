@@ -20,7 +20,7 @@ public class SqlFileCreator
     /// </summary>
     /// <param name="targetRelativeDirectoryPath"></param>
     /// <param name="assemblyAndNameSpaces"></param>
-    public SqlFileCreator(string targetRelativeDirectoryPath, NameValueCollection? assemblyAndNameSpaces)
+    public SqlFileCreator(string targetRelativeDirectoryPath, NameValueCollection assemblyAndNameSpaces)
     {
         _targetRelativeDirectoryPath = targetRelativeDirectoryPath;
 
@@ -41,7 +41,7 @@ public class SqlFileCreator
 
         var builder = new StringBuilder();
 
-        foreach (string? key in _assemblyAndNameSpaces.Keys)
+        foreach (string key in _assemblyAndNameSpaces.Keys)
         {
             builder.AppendLine(CreateSqlFileWithAssembly(key, _assemblyAndNameSpaces[key]));
         }
@@ -83,7 +83,7 @@ public class SqlFileCreator
         return sql;
     }
 
-    private string CreateSqlFileWithAssembly(string? assemblyName, string? fullNameSpace)
+    private string CreateSqlFileWithAssembly(string assemblyName, string fullNameSpace)
     {
         if (string.IsNullOrWhiteSpace(assemblyName))
         {
@@ -104,8 +104,7 @@ public class SqlFileCreator
             .Where(o => o.Namespace == fullNameSpace && o is { IsPublic: true, IsVisible: true })
             .ToList();
 
-        filterTypes.ForEach(
-            o =>
+        filterTypes.ForEach(o =>
             {
                 var sqlContent = CreateSqlFileWithType(o);
 

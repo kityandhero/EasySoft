@@ -20,7 +20,7 @@
     <ItemGroup>
         <PackageReference Include="MiniProfiler.AspNetCore"/>
         <PackageReference Include="MiniProfiler.AspNetCore.Mvc"/>
-        <PackageReference Include="MiniProfiler.EntityFrameworkCore"/>
+        <PackageReference Include="MiniProfiler.Shared"/>
     </ItemGroup>
 
     <ItemGroup>

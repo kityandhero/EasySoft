@@ -3,6 +3,7 @@ using EasySoft.Core.AccessWayTransceiver.Collectors;
 using EasySoft.Core.AccessWayTransceiver.Services;
 using EasySoft.Core.AdvanceFileRecord;
 using EasySoft.UtilityTools.Standard.Producers;
+using EasySoft.UtilityTools.Core.Channels;
 
 namespace EasySoft.Core.AccessWayTransceiver.Extensions;
 

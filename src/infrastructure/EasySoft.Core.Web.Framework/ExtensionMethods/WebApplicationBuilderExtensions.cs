@@ -1,4 +1,5 @@
-﻿using EasySoft.Core.EntityFramework.Extensions;
+﻿using EasySoft.Core.AdvanceNLog.Exceptionless.ExtensionMethods;
+using EasySoft.Core.EntityFramework.Extensions;
 using EasySoft.Core.GeneralLogTransceiver.Extensions;
 using EasySoft.Core.Swagger.Configures;
 using EasySoft.Core.Swagger.ExtensionMethods;

@@ -20,7 +20,7 @@ public static class ChannelAssist
     /// </summary>
     /// <param name="channel">通道</param>
     /// <param name="successCallback"></param>
-    public static void SetCurrentChannel(IChannel channel, Action<IChannel>? successCallback = null)
+    public static void SetCurrentChannel(IChannel channel, Action<IChannel> successCallback = null)
     {
         _channel = channel;
 

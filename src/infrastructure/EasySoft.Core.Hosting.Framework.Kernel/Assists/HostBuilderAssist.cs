@@ -1,11 +1,14 @@
-﻿using EasySoft.Core.AdvanceNLog.ExtensionMethods;
+﻿using EasySoft.Core.AdvanceNLog.Hosting.ExtensionMethods;
 using EasySoft.Core.CacheCore.ExtensionMethods;
 using EasySoft.Core.CacheImplementation.ExtensionMethods;
 using EasySoft.Core.Data.ExtensionMethods;
+using EasySoft.Core.ErrorLogTransceiver.Extensions;
+using EasySoft.Core.GeneralLogTransceiver.Extensions;
 using EasySoft.Core.Mapster.ExtensionMethods;
 using EasySoft.Core.MediatR.ExtensionMethods;
 using EasySoft.Core.Messaging.SlimMessageBus.Extensions;
 using EasySoft.Core.MiniProfiler.Extensions;
+using EasySoft.Core.SqlLogTransceiver.Extensions;
 using EasySoft.UtilityTools.Core.Assists;
 using EasySoft.UtilityTools.Core.Configures;
 using EasySoft.UtilityTools.Core.Extensions;
@@ -18,14 +21,14 @@ namespace EasySoft.Core.Hosting.Framework.Kernel.Assists;
 
 public static class HostBuilderAssist
 {
-    public static IHostBuilder CreateBuilder(
+    public static HostApplicationBuilder CreateBuilder(
         string[] args
     )
     {
         return CreateBuilder<DefaultStartUpConfigure>(args);
     }
 
-    public static IHostBuilder CreateBuilder<TStartUpConfigure>(
+    public static HostApplicationBuilder CreateBuilder<TStartUpConfigure>(
         string[] args
     ) where TStartUpConfigure : IStartUpConfigure
     {
@@ -37,7 +40,7 @@ public static class HostBuilderAssist
         return builder;
     }
 
-    public static IHostBuilder CreateBuilder(
+    public static HostApplicationBuilder CreateBuilder(
         IChannel channel,
         string[] args
     )
@@ -45,12 +48,14 @@ public static class HostBuilderAssist
         return CreateBuilder<DefaultStartUpConfigure>(channel, args);
     }
 
-    public static IHostBuilder CreateBuilder<TStartUpConfigure>(
+    public static HostApplicationBuilder CreateBuilder<TStartUpConfigure>(
         IChannel channel,
         string[] args
     ) where TStartUpConfigure : IStartUpConfigure
     {
-        var builder = Host.CreateDefaultBuilder(args);
+        var builder = Host.CreateApplicationBuilder(args);
+
+        // var builder = Host.CreateDefaultBuilder(args);
 
         StartupDescriptionMessageAssist.AddExecute(
             $"{nameof(CreateBuilder)}<{typeof(TStartUpConfigure).Name}>."
@@ -59,8 +64,8 @@ public static class HostBuilderAssist
         return CreateCore<TStartUpConfigure>(builder, channel);
     }
 
-    private static IHostBuilder CreateCore<TStartUpConfigure>(
-        IHostBuilder builder,
+    private static HostApplicationBuilder CreateCore<TStartUpConfigure>(
+        HostApplicationBuilder builder,
         IChannel channel
     ) where TStartUpConfigure : IStartUpConfigure
     {
@@ -68,60 +73,65 @@ public static class HostBuilderAssist
             $"{nameof(CreateCore)}."
         );
 
-        builder.ConfigureHostConfiguration(_ =>
-                {
-                    // 这里配置源已经加载好，包含 DOTNET_ENVIRONMENT
-                }
-            )
+        StartUpConfigureInit<TStartUpConfigure>(builder.Configuration);
 
-            // .ConfigureLogging(logging =>
-            //     {
-            //         logging.ClearProviders();
-            //         logging.AddNLog();
-            //     }
-            // )
-            .ConfigureServices((hostBuilderContext, services) =>
-                {
-                    StartUpConfigureInit<TStartUpConfigure>(hostBuilderContext.Configuration);
+        HostEnvironmentAssist.SetEnvironment(builder.Environment);
 
-                    HostEnvironmentAssist.SetEnvironment(hostBuilderContext.HostingEnvironment);
+        builder.Services.AddApplicationConfigureAssist(builder.Configuration);
 
-                    services.AddApplicationConfigureAssist(hostBuilderContext.Configuration);
+        builder.Services.AddJsonSerializerSettings();
 
-                    services.AddJsonSerializerSettings();
+        builder.Services.AddSingleton<IHostEnvironment, HostingEnvironment>();
 
-                    services.AddSingleton<IHostEnvironment, HostingEnvironment>();
+        builder.Services.AddAdvanceNLog(
+            builder.Configuration,
+            HostEnvironmentAssist.IsDevelopment()
+        );
 
-                    services.AddAdvanceNLog(
-                        hostBuilderContext.Configuration,
-                        HostEnvironmentAssist.IsDevelopment()
-                    );
+        builder.Services.AddAdvanceApplicationChannel(channel);
 
-                    services.AddAdvanceApplicationChannel(channel);
+        builder.Services.AddHttpClient();
 
-                    services.AddHttpClient();
+        builder.Services.AddEndpointsApiExplorer();
 
-                    services.AddEndpointsApiExplorer();
+        #region Cache
 
-                    #region Cache
+        builder.Services.AddCacheCore(builder.Configuration);
 
-                    services.AddCacheCore(hostBuilderContext.Configuration);
+        builder.Services.AddAdvanceCacheImplementation();
 
-                    services.AddAdvanceCacheImplementation();
+        #endregion
 
-                    #endregion
+        builder.Services.AddAdvanceMapster();
 
-                    services.AddAdvanceMapster();
+        builder.Services.AddAdvanceMediatR();
 
-                    services.AddAdvanceMediatR();
+        builder.Services.AddAdvanceMiniProfile(builder.Configuration);
 
-                    services.AddAdvanceMiniProfile(hostBuilderContext.Configuration);
+        builder.Services.AddKernelMessagingWithJson();
 
-                    services.AddKernelMessagingWithJson();
+        builder.Services.AddAssemblyBusinessServices();
 
-                    services.AddAssemblyBusinessServices();
-                }
-            );
+        #region ErrorLogTransceiverProducer
+
+        builder.AddErrorLogTransceiverCore();
+        builder.AddErrorLogCollector();
+
+        #endregion
+
+        #region GeneralLogTransceiverProducer
+
+        builder.AddGeneralLogTransceiverCore();
+        builder.AddGeneralLogCollector();
+
+        #endregion
+
+        #region SqlLogTransceiverProducer
+
+        builder.AddSqlLogTransceiverCore();
+        builder.AddSqlLogCollector();
+
+        #endregion
 
         return builder;
     }

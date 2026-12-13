@@ -45,13 +45,13 @@ public interface IApiResult<TData, TExtraData> : IActionResult
     /// 主要数据
     /// </summary>
     [Description("主要数据")]
-    TData? Data { get; set; }
+    TData Data { get; set; }
 
     /// <summary>
     /// 扩展数据
     /// </summary>
     [Description("扩展数据")]
-    TExtraData? ExtraData { get; set; }
+    TExtraData ExtraData { get; set; }
 
     /// <summary>
     /// Set CamelCase

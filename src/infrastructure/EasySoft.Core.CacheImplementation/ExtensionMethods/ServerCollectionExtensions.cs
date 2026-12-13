@@ -1,4 +1,5 @@
-﻿using EasySoft.Core.CacheImplementation.Operators;
+﻿using EasySoft.Core.CacheCore.interfaces;
+using EasySoft.Core.CacheImplementation.Operators;
 
 namespace EasySoft.Core.CacheImplementation.ExtensionMethods;
 

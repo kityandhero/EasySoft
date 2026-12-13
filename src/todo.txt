@@ -5,3 +5,13 @@ AddSqlLogTransmitter 仅定时开启
 
 
 Behavior 模板（日志 + 链路追踪 + 基础校验）
+
+MQTT
+
+PLC
+
+工控物联网
+
+GRPC
+
+EntityFrameWork

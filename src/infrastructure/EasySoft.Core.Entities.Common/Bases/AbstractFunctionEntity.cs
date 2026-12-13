@@ -1,7 +1,8 @@
-﻿using System.Linq.Expressions;
-using EasySoft.UtilityTools.Standard;
+﻿using EasySoft.UtilityTools.Standard;
 using EasySoft.UtilityTools.Standard.Assists;
 using EasySoft.UtilityTools.Standard.Extensions;
+using EasySoft.Core.Dapper.Base;
+using EasySoft.UtilityTools.Standard.Attributes;
 
 namespace EasySoft.Core.Entities.Common.Bases;
 

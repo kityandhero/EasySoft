@@ -2,6 +2,17 @@
 using EasySoft.UtilityTools.Core.Assists;
 using EasySoft.UtilityTools.Standard.Messages;
 using EasySoft.UtilityTools.Standard.Producers;
+using EasySoft.Core.Dapper.Enums;
+using EasySoft.Core.Dapper.Interfaces;
+using EasySoft.Core.Sql.Assists;
+using EasySoft.UtilityTools.Core.Channels;
+using EasySoft.UtilityTools.Standard;
+using EasySoft.UtilityTools.Standard.Assists;
+using EasySoft.UtilityTools.Standard.Collector;
+using EasySoft.UtilityTools.Standard.Enums;
+using EasySoft.UtilityTools.Standard.Exceptions;
+using EasySoft.UtilityTools.Standard.Extensions;
+using EasySoft.UtilityTools.Standard.Result.Implements;
 
 namespace EasySoft.Core.Dapper.Elegant.Assists;
 
@@ -1033,11 +1044,9 @@ public class QueryAssist
                 return;
             }
 
-            var applicationConfigureAssist = ServiceProviderAssist.Resolve<ApplicationConfigureAssist>();
+            var sqlLogCollector = ServiceProviderAssist.Resolve<ISqlLogCollector>();
 
-            var transmissionSqlLogConfigValue = applicationConfigureAssist.GetUseSqlLogTransceiver();
-
-            if (transmissionSqlLogConfigValue.Value)
+            if (sqlLogCollector == null)
             {
                 return;
             }
@@ -1128,11 +1137,9 @@ public class QueryAssist
             IMapperChannel mapperChannel
         )
         {
-            var applicationConfigureAssist = ServiceProviderAssist.Resolve<ApplicationConfigureAssist>();
+            var sqlLogCollector = ServiceProviderAssist.Resolve<ISqlLogCollector>();
 
-            var transmissionSqlLogConfigValue = applicationConfigureAssist.GetUseSqlLogTransceiver();
-
-            if (transmissionSqlLogConfigValue.Value)
+            if (sqlLogCollector == null)
             {
                 return;
             }

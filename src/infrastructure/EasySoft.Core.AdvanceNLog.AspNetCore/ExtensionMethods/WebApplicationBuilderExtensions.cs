@@ -1,5 +1,4 @@
-﻿using EasySoft.Core.AdvanceNLog.ExtensionMethods;
-using EasySoft.UtilityTools.Core.Assists;
+﻿using EasySoft.UtilityTools.Core.Assists;
 using EasySoft.UtilityTools.Core.Extensions;
 
 namespace EasySoft.Core.AdvanceNLog.AspNetCore.ExtensionMethods;
@@ -13,7 +12,7 @@ public static class WebApplicationBuilderExtensions
     /// </summary>
     /// <param name="builder">构建器</param>
     /// <returns>构建器</returns>
-    public static WebApplicationBuilder AddAdvanceNLog(
+    public static WebApplicationBuilder AddAdvanceNLogWeb(
         this WebApplicationBuilder builder
     )
     {
@@ -22,31 +21,10 @@ public static class WebApplicationBuilderExtensions
             return builder;
         }
 
-        builder.Services.AddAdvanceNLog(
+        builder.Services.AddAdvanceNLogWeb(
             builder.Configuration,
             HostEnvironmentAssist.GetEnvironment().IsDevelopment()
         );
-
-        return builder;
-    }
-
-    /// <summary>
-    /// 注入日志框架
-    /// </summary>
-    /// <param name="builder">构建器</param>
-    /// <param name="action">选项配置器</param>
-    /// <returns>构建器</returns>
-    public static WebApplicationBuilder AddAdvanceNLog(
-        this WebApplicationBuilder builder,
-        Func<LoggingConfiguration> action
-    )
-    {
-        if (builder.HasRegistered(UniqueIdentifierAddAdvanceNLog))
-        {
-            return builder;
-        }
-
-        builder.Services.AddAdvanceNLog(action);
 
         return builder;
     }

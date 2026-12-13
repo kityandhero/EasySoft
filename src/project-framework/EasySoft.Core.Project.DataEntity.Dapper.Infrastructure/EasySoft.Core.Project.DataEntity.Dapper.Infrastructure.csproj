@@ -10,6 +10,7 @@
     <ItemGroup>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj"/>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Entities.Common\EasySoft.Core.Entities.Common.csproj"/>
+        <ProjectReference Include="..\..\infrastructure\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

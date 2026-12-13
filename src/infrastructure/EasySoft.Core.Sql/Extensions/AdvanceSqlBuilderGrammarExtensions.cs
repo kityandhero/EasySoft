@@ -297,7 +297,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         Expression<Func<T2>> propertyLambda2
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type1);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type1);
 
         {
             var m = type1.Create();
@@ -317,7 +317,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
             }
         }
 
-        var p2 = TransferAssist.GetTableAndColumnName(propertyLambda2, out Type? type2);
+        var p2 = TransferAssist.GetTableAndColumnName(propertyLambda2, out Type type2);
 
         {
             var m = type2.Create();
@@ -364,7 +364,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         string p2
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -409,7 +409,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         Guid p2
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -454,7 +454,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         int p2
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -499,7 +499,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         long p2
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -544,7 +544,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         DateTime p2
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -592,7 +592,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         ConditionType conditionType = ConditionType.Eq
     ) where T1 : IEntity, new() where T2 : IEntity, new()
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type1);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type1);
 
         {
             var m = type1.Create();
@@ -612,7 +612,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
             }
         }
 
-        var p2 = TransferAssist.GetTableAndColumnName(propertyLambda2, out Type? type2);
+        var p2 = TransferAssist.GetTableAndColumnName(propertyLambda2, out Type type2);
 
         {
             var m = type2.Create();
@@ -660,7 +660,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         string p2
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -705,7 +705,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         Guid p2
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -752,7 +752,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         ConditionType conditionType = ConditionType.Eq
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -800,7 +800,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         ConditionType conditionType = ConditionType.Eq
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 
@@ -848,7 +848,7 @@ public static class AdvanceSqlBuilderGrammarExtensions
         ConditionType conditionType = ConditionType.Eq
     )
     {
-        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type? type);
+        var p1 = TransferAssist.GetTableAndColumnName(propertyLambda, out Type type);
 
         var m = type.Create();
 

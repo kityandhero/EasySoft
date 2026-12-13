@@ -1,17 +1,6 @@
 ﻿// Global using directives
 
 global using System.ComponentModel;
-global using EasySoft.Core.AuthenticationCore.Attributes;
-global using EasySoft.Core.AuthenticationCore.ExtensionMethods;
-global using EasySoft.Core.AuthenticationCore.Filters;
-global using EasySoft.Core.AuthenticationCore.Operators;
-global using EasySoft.Core.CacheCore.interfaces;
-global using EasySoft.UtilityTools.Core.Assists;
-global using EasySoft.UtilityTools.Standard;
-global using EasySoft.UtilityTools.Standard.Enums;
-global using EasySoft.UtilityTools.Standard.Extensions;
-global using EasySoft.UtilityTools.Standard.Media.Image;
-global using EasySoft.UtilityTools.Standard.Securities.Encryption;
 global using Microsoft.AspNetCore.Builder;
 global using Microsoft.AspNetCore.Hosting;
 global using Microsoft.AspNetCore.Http;

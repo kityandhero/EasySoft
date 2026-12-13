@@ -21,11 +21,11 @@
         <PackageReference Include="SlimMessageBus.Host.RabbitMQ"/>
         <PackageReference Include="SlimMessageBus.Host.Serialization.Json"/>
     </ItemGroup>
-        
+
     <ItemGroup>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AccessWayTransceiver\EasySoft.Core.AccessWayTransceiver.csproj"/>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AdvanceNLog.AspNetCore\EasySoft.Core.AdvanceNLog.AspNetCore.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AdvanceNLog\EasySoft.Core.AdvanceNLog.csproj"/>
+        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AdvanceNLog.Abstractions\EasySoft.Core.AdvanceNLog.Abstractions.csproj"/>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.ChannelCheckTransceiver\EasySoft.Core.ChannelCheckTransceiver.csproj"/>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.ErrorLogTransceiver\EasySoft.Core.ErrorLogTransceiver.csproj"/>
         <ProjectReference Include="..\..\infrastructure\EasySoft.Core.GeneralLogTransceiver\EasySoft.Core.GeneralLogTransceiver.csproj"/>

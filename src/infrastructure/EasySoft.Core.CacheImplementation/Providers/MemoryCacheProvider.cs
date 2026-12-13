@@ -1,6 +1,4 @@
-﻿using Microsoft.Extensions.Caching.Memory;
-
-namespace EasySoft.Core.CacheImplementation.Providers;
+﻿namespace EasySoft.Core.CacheImplementation.Providers;
 
 /// <summary>
 /// MemoryCacheProvider

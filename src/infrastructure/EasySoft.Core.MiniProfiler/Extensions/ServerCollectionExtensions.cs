@@ -35,7 +35,7 @@ public static class ServerCollectionExtensions
         {
             return null;
         }
-
+   
         var miniProfilerBuilder = services.AddMiniProfiler(options =>
             {
                 options.RouteBasePath = "/profiler";

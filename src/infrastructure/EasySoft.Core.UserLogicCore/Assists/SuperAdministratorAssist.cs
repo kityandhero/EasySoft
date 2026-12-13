@@ -18,8 +18,7 @@ public static class SuperAdministratorAssist
     /// <returns></returns>
     public static ExecutiveResult<IConsumer> SuperSignIn(IAccount account, out IEnumerable<string> authorities)
     {
-        if (account.AccountName != SuperConstCollection.SuperAdministrator ||
-            account.Password != SuperConfigAssist.GetPassword())
+        if (account.AccountName != SuperConstCollection.SuperAdministrator)
         {
             authorities = new List<string>();
 

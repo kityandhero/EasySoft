@@ -54,7 +54,7 @@ public static class KernelExtensions
 
         builder.Services.AddJsonSerializerSettings();
 
-        builder.AddAdvanceNLog();
+        builder.AddAdvanceNLogWeb();
 
         builder.AddAdvanceUrls();
         builder.AddAdvanceApplicationChannel(channel);

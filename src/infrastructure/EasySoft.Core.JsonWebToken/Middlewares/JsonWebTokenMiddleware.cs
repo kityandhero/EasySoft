@@ -2,7 +2,7 @@
 using EasySoft.Core.JsonWebToken.Assists;
 using EasySoft.UtilityTools.AspNetCore.Extensions;
 using EasySoft.UtilityTools.AspNetCore.Results.Implements;
-using EasySoft.UtilityTools.Standard.Producers;
+using EasySoft.UtilityTools.Standard.Collector;
 
 namespace EasySoft.Core.JsonWebToken.Middlewares;
 
@@ -59,18 +59,20 @@ public class JsonWebTokenMiddleware : IMiddleware
         }
         catch (Exception e)
         {
-            var applicationConfigureAssist = ServiceProviderAssist.Resolve<ApplicationConfigureAssist>();
+            var errorLogCollector = ServiceProviderAssist.Resolve<IErrorLogCollector>();
 
-            var transmissionErrorConfigValue = applicationConfigureAssist.GetUseErrorLogTransceiver();
-
-            if (!transmissionErrorConfigValue.Value)
+            if (errorLogCollector != null)
             {
-                await ServiceProviderAssist.Resolve<IErrorLogProducer>()
-                    .SendAsync(
+                ServiceProviderAssist.Resolve<IErrorLogCollector>()
+                    .Publish(
                         e,
                         0,
                         context.BuildRequestInfo()
                     );
+            }
+            else
+            {
+                logger.LogWarning("ErrorLog collector not exist!");
             }
 
             await context.Response.WriteObjectAsJsonAsync(

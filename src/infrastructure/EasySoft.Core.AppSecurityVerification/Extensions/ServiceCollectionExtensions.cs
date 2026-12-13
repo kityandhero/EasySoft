@@ -1,5 +1,4 @@
 ﻿using EasySoft.Core.AppSecurityVerification.Assists;
-using Microsoft.Extensions.Configuration;
 
 namespace EasySoft.Core.AppSecurityVerification.Extensions;
 

@@ -12,7 +12,6 @@ global using EasySoft.Core.EnvironmentAuxiliary.ExtensionMethods;
 global using EasySoft.Core.EasyToken.ExtensionMethods;
 global using EasySoft.Core.ErrorLogTransceiver.Extensions;
 global using EasySoft.Core.ErrorLogTransceiver.Producers;
-global using EasySoft.Core.Exceptionless.ExtensionMethods;
 global using EasySoft.Core.Hangfire.ExtensionMethods;
 global using EasySoft.Core.JsonWebToken.ExtensionMethods;
 global using EasySoft.Core.Mapster.ExtensionMethods;

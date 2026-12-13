@@ -3,6 +3,7 @@ using EasySoft.Core.AccessWayTransceiver.Consumers;
 using EasySoft.Core.AdvanceFileRecord;
 using EasySoft.UtilityTools.Core.Assists;
 using EasySoft.UtilityTools.Standard.Exceptions;
+using EasySoft.UtilityTools.Core.Extensions;
 
 namespace EasySoft.Core.AccessWayTransceiver.Extensions;
 

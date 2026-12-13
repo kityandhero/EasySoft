@@ -1,6 +1,7 @@
 ﻿using EasySoft.Core.AppSecurityVerification.Detectors.Interfaces;
 using EasySoft.UtilityTools.AspNetCore.Configures;
 using EasySoft.UtilityTools.Core.Assists;
+using EasySoft.UtilityTools.Core.Extensions;
 
 namespace EasySoft.Core.AppSecurityVerification.Extensions;
 

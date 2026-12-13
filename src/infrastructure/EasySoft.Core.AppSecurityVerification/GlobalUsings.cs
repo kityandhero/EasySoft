@@ -1,17 +1,10 @@
 ﻿// Global using directives
 
 global using Castle.DynamicProxy;
-global using EasySoft.Core.Refit.ExtensionMethods;
-global using EasySoft.UtilityTools.Core.Channels;
-global using EasySoft.UtilityTools.Core.Extensions;
-global using EasySoft.UtilityTools.Standard.Assists;
-global using EasySoft.UtilityTools.Standard.DataTransferObjects;
-global using EasySoft.UtilityTools.Standard.Exceptions;
-global using EasySoft.UtilityTools.Standard.Extensions;
-global using EasySoft.UtilityTools.Standard.Notifications;
 global using MediatR;
 global using Microsoft.AspNetCore.Builder;
 global using Microsoft.AspNetCore.Hosting;
+global using Microsoft.Extensions.Configuration;
 global using Microsoft.Extensions.DependencyInjection;
 global using Microsoft.Extensions.DependencyInjection.Extensions;
 global using Microsoft.Extensions.Hosting;
