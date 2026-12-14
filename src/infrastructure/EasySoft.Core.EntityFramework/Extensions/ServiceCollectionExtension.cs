@@ -201,6 +201,13 @@ public static class ServiceCollectionExtension
         return services;
     }
 
+    /// <summary>
+    /// AddAdvanceTenantContextFactory
+    /// </summary>
+    /// <param name="services"></param>
+    /// <typeparam name="TFactory"></typeparam>
+    /// <typeparam name="T"></typeparam>
+    /// <returns></returns>
     public static IServiceCollection AddAdvanceTenantContextFactory<TFactory, T>(
         this IServiceCollection services
     )
@@ -216,6 +223,13 @@ public static class ServiceCollectionExtension
         return services;
     }
 
+    /// <summary>
+    /// AddAdvanceTenantContext
+    /// </summary>
+    /// <param name="services"></param>
+    /// <typeparam name="TFactory"></typeparam>
+    /// <typeparam name="T"></typeparam>
+    /// <returns></returns>
     public static IServiceCollection AddAdvanceTenantContext<TFactory, T>(
         this IServiceCollection services
     )

@@ -67,7 +67,7 @@ public static class SwaggerConfigure
         GeneralResponseHeaders = new Dictionary<string, OpenApiHeader>();
         AbnormalResponseCollection = new Dictionary<string, OpenApiResponse>();
         IgnoreRoutesAssemblyFilters = new Dictionary<string, Func<string, string, bool>>();
-        SecurityScheme = new KeyValuePair<string, OpenApiSecurityScheme?>("", null);
+        SecurityScheme = new KeyValuePair<string, OpenApiSecurityScheme>("", null);
         GlobalSecuritySwitch = false;
     }
 

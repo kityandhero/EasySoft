@@ -12,6 +12,8 @@
     </ItemGroup>
 
     <ItemGroup>
+        <ProjectReference Include="..\..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
         <ProjectReference Include="..\EasySoft.Simple.WebLog.Domain\EasySoft.Simple.WebLog.Domain.csproj"/>
     </ItemGroup>
 

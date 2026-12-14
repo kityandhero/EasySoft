@@ -18,8 +18,7 @@ var client = new ConfigClient(
     "DEV"
 );
 
-Task.Run(
-    async () =>
+await Task.Run(async () =>
     {
         while (true)
         {
@@ -38,7 +37,7 @@ Task.Run(
     }
 );
 
-client.ConnectAsync(); //如果不是mvc项目，不使用AddAgileConfig方法的话，需要手动调用ConnectAsync方法来跟服务器建立连接
+await  client.ConnectAsync(); //如果不是mvc项目，不使用AddAgileConfig方法的话，需要手动调用ConnectAsync方法来跟服务器建立连接
 
 Console.WriteLine("Test started .");
 Console.Read();

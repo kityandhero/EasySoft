@@ -1,4 +1,5 @@
 ﻿using EasySoft.Core.UserLogicCore.Entities.Interfaces;
+using EasySoft.UtilityTools.Standard.Enums;
 
 namespace EasySoft.Core.UserLogicCore.Entities.implements;
 

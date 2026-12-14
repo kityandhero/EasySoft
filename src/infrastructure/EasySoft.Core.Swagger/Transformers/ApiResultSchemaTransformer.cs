@@ -3,8 +3,18 @@ using EasySoft.UtilityTools.AspNetCore.Results.Interfaces;
 
 namespace EasySoft.Core.Swagger.Transformers;
 
+/// <summary>
+/// ApiResultSchemaTransformer
+/// </summary>
 public class ApiResultSchemaTransformer : IOpenApiSchemaTransformer
 {
+    /// <summary>
+    /// TransformAsync
+    /// </summary>
+    /// <param name="schema"></param>
+    /// <param name="context"></param>
+    /// <param name="cancellationToken"></param>
+    /// <returns></returns>
     public Task TransformAsync(
         OpenApiSchema schema,
         OpenApiSchemaTransformerContext context,

@@ -10,7 +10,7 @@ public sealed class AdvanceRedLockFactory : RedLockFactory, IAdvanceRedLockFacto
 
     public static AdvanceRedLockFactory CreateFactory(
         IList<RedLockEndPoint> endPoints,
-        ILoggerFactory? loggerFactory = null
+        ILoggerFactory loggerFactory = null
     )
     {
         return (AdvanceRedLockFactory)Create(endPoints, loggerFactory);

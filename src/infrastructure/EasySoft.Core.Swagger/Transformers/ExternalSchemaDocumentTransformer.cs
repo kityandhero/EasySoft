@@ -4,8 +4,17 @@ using EasySoft.UtilityTools.AspNetCore.Results.Interfaces;
 
 namespace EasySoft.Core.Swagger.Transformers;
 
+/// <summary>
+/// ExternalSchemaDocumentTransformer
+/// </summary>
 public class ExternalSchemaDocumentTransformer : IOpenApiDocumentTransformer
 {
+    /// <summary>
+    /// TransformAsync
+    /// </summary>
+    /// <param name="document"></param>
+    /// <param name="context"></param>
+    /// <param name="cancellationToken"></param>
     public async Task TransformAsync(
         OpenApiDocument document,
         OpenApiDocumentTransformerContext context,

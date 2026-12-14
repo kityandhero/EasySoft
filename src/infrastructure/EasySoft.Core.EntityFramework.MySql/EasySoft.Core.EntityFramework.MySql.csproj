@@ -7,6 +7,9 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Data\EasySoft.Core.Data.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.EntityFramework\EasySoft.Core.EntityFramework.csproj"/>
     </ItemGroup>
 

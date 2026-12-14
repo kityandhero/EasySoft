@@ -1,4 +1,6 @@
-﻿using EasySoft.UtilityTools.Standard.Models;
+﻿using System.Threading.Channels;
+using EasySoft.UtilityTools.Standard.Models;
+using Channel = EasySoft.UtilityTools.Standard.Models.Channel;
 
 namespace EasySoft.Simple.DomainDrivenDesign.Domain.Shared.Enums;
 

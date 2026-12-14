@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>warnings</Nullable>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <Title>EasySoft.Core.Web.Framework</Title>
+        <Description>EasySoft.Core.Web.Framework</Description>
+        <PackageProjectUrl>https://github.com/kityandhero/EasySoft</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/kityandhero/EasySoft</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Asp.Versioning.Abstractions"/>
+        <PackageReference Include="Asp.Versioning.Mvc"/>
+        <PackageReference Include="Asp.Versioning.Mvc.ApiExplorer"/>
+        <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson"/>
+        <PackageReference Include="Microsoft.Extensions.Configuration.Binder"/>
+        <PackageReference Include="Microsoft.OpenApi"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Data\EasySoft.Core.Data.csproj"/>
+        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.EntityFramework\EasySoft.Core.EntityFramework.csproj"/>
+        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Swagger\EasySoft.Core.Swagger.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.EnvironmentAuxiliary\EasySoft.Core.EnvironmentAuxiliary.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.CacheImplementation\EasySoft.Core.CacheImplementation.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.EasyToken\EasySoft.Core.EasyToken.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.ErrorLogTransceiver\EasySoft.Core.ErrorLogTransceiver.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceNLog.Exceptionless\EasySoft.Core.AdvanceNLog.Exceptionless.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.GeneralLogTransceiver\EasySoft.Core.GeneralLogTransceiver.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Hangfire\EasySoft.Core.Hangfire.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.JsonWebToken\EasySoft.Core.JsonWebToken.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Mapster\EasySoft.Core.Mapster.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.MediatR\EasySoft.Core.MediatR.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.MiniProfiler\EasySoft.Core.MiniProfiler.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceNLog.Abstractions\EasySoft.Core.AdvanceNLog.Abstractions.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.PermissionVerification\EasySoft.Core.PermissionVerification.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.PrepareStartWork\EasySoft.Core.PrepareStartWork.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.SqlLogTransceiver\EasySoft.Core.SqlLogTransceiver.csproj"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Folder Include="Assists"/>
+        <Folder Include="BuilderAssists\"/>
+    </ItemGroup>
+</Project>

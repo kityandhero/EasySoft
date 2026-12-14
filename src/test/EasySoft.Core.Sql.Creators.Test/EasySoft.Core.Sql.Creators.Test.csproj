@@ -16,7 +16,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Sql\EasySoft.Core.Sql.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Sql\EasySoft.Core.Sql.csproj"/>
         <ProjectReference Include="..\..\project-framework\EasySoft.Core.Project.DataEntity.Dapper.Infrastructure\EasySoft.Core.Project.DataEntity.Dapper.Infrastructure.csproj"/>
     </ItemGroup>
 

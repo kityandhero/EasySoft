@@ -15,11 +15,19 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\EasySoft.Core.ChannelCheckTransceiver\EasySoft.Core.ChannelCheckTransceiver.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceFileRecord\EasySoft.Core.AdvanceFileRecord.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Dapper.AspNetCore\EasySoft.Core.Dapper.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Data\EasySoft.Core.Data.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Refit\EasySoft.Core.Refit.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.AuthenticationCore\EasySoft.Core.AuthenticationCore.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.ChannelCheckTransceiver\EasySoft.Core.ChannelCheckTransceiver.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.PermissionVerification\EasySoft.Core.PermissionVerification.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.Web.Framework.Kernel\EasySoft.Core.Web.Framework.Kernel.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.Config\EasySoft.Core.Config.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.EntityFramework\EasySoft.Core.EntityFramework.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.Web.Framework.Kernel\EasySoft.Core.Web.Framework.Kernel.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.Web.Framework\EasySoft.Core.Web.Framework.csproj"/>
-        <ProjectReference Include="..\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

@@ -80,7 +80,7 @@ public class EntityConfigure : IEntityConfigure
 
     #region Static
 
-    private static void SetTable(ModelBuilder modelBuilder, IEnumerable<Type>? types)
+    private static void SetTable(ModelBuilder modelBuilder, IEnumerable<Type> types)
     {
         if (types is null)
         {

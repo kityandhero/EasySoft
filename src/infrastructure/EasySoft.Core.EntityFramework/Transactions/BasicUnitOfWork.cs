@@ -24,7 +24,7 @@ public abstract class BasicUnitOfWork<TContext> : IUnitOfWork where TContext : B
     /// <summary>
     /// DbTransaction
     /// </summary>
-    protected IDbContextTransaction? DbTransaction { get; set; }
+    protected IDbContextTransaction DbTransaction { get; set; }
 
     /// <summary>
     /// WhetherStartingUow
@@ -40,7 +40,9 @@ public abstract class BasicUnitOfWork<TContext> : IUnitOfWork where TContext : B
     public void BeginTransaction(IsolationLevel isolationLevel = IsolationLevel.ReadCommitted, bool distributed = false)
     {
         if (AdvanceContext.Database.CurrentTransaction is not null)
+        {
             throw new ArgumentException($"UnitOfWork Error,{AdvanceContext.Database.CurrentTransaction}");
+        }
 
         DbTransaction = GetDbContextTransaction(isolationLevel, distributed);
     }
@@ -104,7 +106,9 @@ public abstract class BasicUnitOfWork<TContext> : IUnitOfWork where TContext : B
     private IDbContextTransaction CheckDbTransactionExistence()
     {
         if (DbTransaction is null)
+        {
             throw new ArgumentNullException(nameof(DbTransaction), "IDbContextTransaction is null");
+        }
 
         return DbTransaction;
     }
@@ -115,9 +119,15 @@ public abstract class BasicUnitOfWork<TContext> : IUnitOfWork where TContext : B
     /// <param name="disposing"></param>
     protected virtual void Dispose(bool disposing)
     {
-        if (!disposing) return;
+        if (!disposing)
+        {
+            return;
+        }
 
-        if (DbTransaction is null) return;
+        if (DbTransaction is null)
+        {
+            return;
+        }
 
         DbTransaction.Dispose();
         DbTransaction = null;

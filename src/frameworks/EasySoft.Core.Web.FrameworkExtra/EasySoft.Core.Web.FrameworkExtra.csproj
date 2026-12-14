@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>warnings</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="NLog.Extensions.Logging"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceNLog.Abstractions\EasySoft.Core.AdvanceNLog.Abstractions.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceNLog.AspNetCore\EasySoft.Core.AdvanceNLog.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Config\EasySoft.Core.Config.csproj"/>
+    </ItemGroup>
+
+</Project>

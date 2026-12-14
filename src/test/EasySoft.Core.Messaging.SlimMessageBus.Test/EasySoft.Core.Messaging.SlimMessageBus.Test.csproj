@@ -22,8 +22,9 @@
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Messaging.SlimMessageBus\EasySoft.Core.Messaging.SlimMessageBus.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Messaging\EasySoft.Core.Messaging.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Messaging.SlimMessageBus\EasySoft.Core.Messaging.SlimMessageBus.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Messaging\EasySoft.Core.Messaging.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

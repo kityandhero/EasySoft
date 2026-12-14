@@ -9,29 +9,56 @@ public sealed class CapPublisher : IEventPublisher
         _eventBus = capPublisher;
     }
 
-    public async Task PublishAsync<T>(T eventObj, string? callbackName = null,
-        CancellationToken cancellationToken = default)
+    public async Task PublishAsync<T>(
+        T eventObj,
+        string callbackName = null,
+        CancellationToken cancellationToken = default
+    )
         where T : class
     {
-        await _eventBus.PublishAsync(typeof(T).Name, eventObj, callbackName, cancellationToken);
+        await _eventBus.PublishAsync(
+            typeof(T).Name,
+            eventObj,
+            callbackName,
+            cancellationToken
+        );
     }
 
-    public async Task PublishAsync<T>(T eventObj, IDictionary<string, string?> headers,
-        CancellationToken cancellationToken = default)
-        where T : class
+    public async Task PublishAsync<T>(
+        T eventObj,
+        IDictionary<string, string> headers,
+        CancellationToken cancellationToken = default
+    ) where T : class
     {
-        await _eventBus.PublishAsync(typeof(T).Name, eventObj, headers, cancellationToken);
+        await _eventBus.PublishAsync(
+            typeof(T).Name,
+            eventObj,
+            headers,
+            cancellationToken
+        );
     }
 
-    public void Publish<T>(T eventObj, string? callbackName = null)
-        where T : class
+    public void Publish<T>(
+        T eventObj,
+        string callbackName = null
+    ) where T : class
     {
-        _eventBus.Publish(typeof(T).Name, eventObj, callbackName);
+        _eventBus.Publish(
+            typeof(T).Name,
+            eventObj,
+            callbackName
+        );
     }
 
-    public void Publish<T>(T eventObj, IDictionary<string, string?> headers)
-        where T : class
+    public void Publish<T>(
+        T eventObj,
+        IDictionary<string, string> headers
+    ) where T : class
     {
-        _eventBus.Publish(typeof(T).Name, eventObj, headers);
+        _eventBus.Publish(
+            typeof(T).Name,
+            eventObj,
+            headers
+        );
     }
 }

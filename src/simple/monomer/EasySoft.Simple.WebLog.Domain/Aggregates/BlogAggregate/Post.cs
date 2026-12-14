@@ -11,7 +11,7 @@ public class Post : BaseAggregateOperatorRoot
     /// <summary>
     /// 博客标识
     /// </summary>
-    public Blog? Blog { get; set; }
+    public Blog Blog { get; set; }
 
     public Post()
     {

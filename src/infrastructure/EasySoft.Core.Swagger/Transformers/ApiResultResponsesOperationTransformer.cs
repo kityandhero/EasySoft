@@ -5,8 +5,18 @@ using EasySoft.UtilityTools.Standard.Extensions;
 
 namespace EasySoft.Core.Swagger.Transformers;
 
+/// <summary>
+/// ApiResultResponsesOperationTransformer
+/// </summary>
 public class ApiResultResponsesOperationTransformer : IOpenApiOperationTransformer
 {
+    /// <summary>
+    /// TransformAsync
+    /// </summary>
+    /// <param name="operation"></param>
+    /// <param name="context"></param>
+    /// <param name="cancellationToken"></param>
+    /// <returns></returns>
     public Task TransformAsync(
         OpenApiOperation operation,
         OpenApiOperationTransformerContext context,

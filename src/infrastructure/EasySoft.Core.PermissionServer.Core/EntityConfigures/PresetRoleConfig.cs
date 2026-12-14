@@ -5,7 +5,7 @@ namespace EasySoft.Core.PermissionServer.Core.EntityConfigures;
 /// <summary>
 /// PresetRoleConfig
 /// </summary>
-public class PresetRoleConfig : BaseEntityTypeConfiguration<PresetRole>
+public class PresetRoleConfig : BaseEntityTypeConfiguration<PresetRole>   
 {
     /// <inheritdoc />
     protected override void ConfigureColumn(EntityTypeBuilder<PresetRole> builder, Type entityType)

@@ -18,7 +18,7 @@ public interface IErrorLogService : IBusinessService
     /// <summary>   
     /// SaveAccessWayModelAsync
     /// </summary>
-    /// <param name="errorLogTransitiveMessage
+    /// <param name="errorLogTransitiveMessage"></param>
     /// <returns></returns>
     Task SaveAsync(IErrorLogTransitiveMessage errorLogTransitiveMessage);
 }

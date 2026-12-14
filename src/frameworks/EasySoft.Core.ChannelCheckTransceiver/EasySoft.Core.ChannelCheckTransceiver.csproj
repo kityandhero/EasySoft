@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>warnings</Nullable>
+        <LangVersion>14</LangVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions"/>
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection"/>
+        <PackageReference Include="SlimMessageBus"/>
+        <PackageReference Include="SlimMessageBus.Host"/>
+        <PackageReference Include="SlimMessageBus.Host.Interceptor"/>
+        <PackageReference Include="SlimMessageBus.Host.Memory"/>
+        <PackageReference Include="SlimMessageBus.Host.RabbitMQ"/>
+        <PackageReference Include="SlimMessageBus.Host.Serialization.Json"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceFileRecord\EasySoft.Core.AdvanceFileRecord.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Messaging.SlimMessageBus\EasySoft.Core.Messaging.SlimMessageBus.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.TransceiverCore\EasySoft.Core.TransceiverCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Folder Include="Entities\Interfaces\"/>
+    </ItemGroup>
+
+
+</Project>

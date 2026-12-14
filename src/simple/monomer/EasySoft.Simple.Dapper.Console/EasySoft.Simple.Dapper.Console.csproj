@@ -13,13 +13,19 @@
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\..\..\infrastructure\EasySoft.Core.Hosting.Framework.Kernel\EasySoft.Core.Hosting.Framework.Kernel.csproj"/>
-        <ProjectReference Include="..\..\..\infrastructure\EasySoft.Core.Dapper.Elegant\EasySoft.Core.Dapper.Elegant.csproj"/>
-        <ProjectReference Include="..\..\..\infrastructure\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj"/>
-        <ProjectReference Include="..\..\..\infrastructure\EasySoft.Core.CacheImplementation\EasySoft.Core.CacheImplementation.csproj"/>
-        <ProjectReference Include="..\..\..\infrastructure\EasySoft.Core.Entities.Common\EasySoft.Core.Entities.Common.csproj"/>
-        <ProjectReference Include="..\..\..\infrastructure\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
-        <ProjectReference Include="..\..\..\infrastructure\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.Core.CacheCore\EasySoft.Core.CacheCore.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.Core.Dapper.Elegant\EasySoft.Core.Dapper.Elegant.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.Core.Sql\EasySoft.Core.Sql.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+        <ProjectReference Include="..\..\..\frameworks\EasySoft.Core.Entities.Sql.Common\EasySoft.Core.Entities.Sql.Common.csproj"/>
+        <ProjectReference Include="..\..\..\frameworks\EasySoft.Core.Hosting.Framework.Kernel\EasySoft.Core.Hosting.Framework.Kernel.csproj"/>
+        <ProjectReference Include="..\..\..\frameworks\EasySoft.Core.Hosting.Framework.Kernel\EasySoft.Core.Hosting.Framework.Kernel.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.Core.Dapper.Elegant\EasySoft.Core.Dapper.Elegant.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.Core.CacheImplementation\EasySoft.Core.CacheImplementation.csproj"/>
+        <ProjectReference Include="..\..\..\frameworks\EasySoft.Core.Entities.Sql.Common\EasySoft.Core.Entities.Sql.Common.csproj"/>
         <ProjectReference Include="..\..\..\project-framework\EasySoft.Core.Project.DataEntity.Dapper.Infrastructure\EasySoft.Core.Project.DataEntity.Dapper.Infrastructure.csproj"/>
     </ItemGroup>
 

@@ -8,9 +8,13 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.Entities.Common\EasySoft.Core.Entities.Common.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Sql\EasySoft.Core.Sql.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.Entities.Sql.Common\EasySoft.Core.Entities.Sql.Common.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

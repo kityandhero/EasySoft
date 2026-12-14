@@ -15,7 +15,7 @@ public static class ConsulRegistrationCenterConfigAssist
 
     private static readonly string FilePath;
 
-    private static IConfiguration? Configuration { get; set; }
+    private static IConfiguration Configuration { get; set; }
 
     private static IConfiguration ConsulConfiguration { get; set; }
 

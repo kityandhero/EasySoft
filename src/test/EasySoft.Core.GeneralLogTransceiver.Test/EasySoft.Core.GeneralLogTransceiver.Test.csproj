@@ -23,13 +23,13 @@
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AccessWayTransceiver\EasySoft.Core.AccessWayTransceiver.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AdvanceNLog.AspNetCore\EasySoft.Core.AdvanceNLog.AspNetCore.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.AdvanceNLog.Abstractions\EasySoft.Core.AdvanceNLog.Abstractions.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.ChannelCheckTransceiver\EasySoft.Core.ChannelCheckTransceiver.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.ErrorLogTransceiver\EasySoft.Core.ErrorLogTransceiver.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.GeneralLogTransceiver\EasySoft.Core.GeneralLogTransceiver.csproj"/>
-        <ProjectReference Include="..\..\infrastructure\EasySoft.Core.SqlLogTransceiver\EasySoft.Core.SqlLogTransceiver.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceNLog.AspNetCore\EasySoft.Core.AdvanceNLog.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.AccessWayTransceiver\EasySoft.Core.AccessWayTransceiver.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.ErrorLogTransceiver\EasySoft.Core.ErrorLogTransceiver.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.GeneralLogTransceiver\EasySoft.Core.GeneralLogTransceiver.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.SqlLogTransceiver\EasySoft.Core.SqlLogTransceiver.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

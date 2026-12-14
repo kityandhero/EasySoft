@@ -7,13 +7,13 @@ public record PostStatus : BaseValueRecord
 {
     public BlogStatusCode Code { get; }
 
-    public string? ChangesReason { get; }
+    public string ChangesReason { get; }
 
     private PostStatus()
     {
     }
 
-    public PostStatus(BlogStatusCode statusCode, string? reason = null)
+    public PostStatus(BlogStatusCode statusCode, string reason = null)
     {
         Code = statusCode;
         ChangesReason = reason is null ? string.Empty : reason.Trim();

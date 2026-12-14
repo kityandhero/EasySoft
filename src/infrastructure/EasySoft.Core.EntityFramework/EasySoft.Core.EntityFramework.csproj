@@ -24,10 +24,12 @@
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\EasySoft.Core.Data\EasySoft.Core.Data.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Data\EasySoft.Core.Data.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.MultiTenant\EasySoft.Core.MultiTenant.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.Domain.Base\EasySoft.Core.Domain.Base.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.MultiTenant\EasySoft.Core.MultiTenant.csproj"/>
-        <ProjectReference Include="..\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

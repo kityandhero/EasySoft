@@ -3,15 +3,15 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.1.32210.238
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.UtilityTools.Core", "infrastructure\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj", "{366A9FAC-B61E-44E3-B566-63F1D8E585BF}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.UtilityTools.Core", "components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj", "{366A9FAC-B61E-44E3-B566-63F1D8E585BF}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.IdGenerator", "infrastructure\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj", "{12413755-B52D-4D6A-B1FB-3641C762F884}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.IdGenerator", "components\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj", "{12413755-B52D-4D6A-B1FB-3641C762F884}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.IntegrationConfig", "infrastructure\EasySoft.IntegrationConfig\EasySoft.IntegrationConfig.csproj", "{D7FA5548-C432-438A-A2FB-8ADA588A7E0A}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.Core.NPOI", "infrastructure\EasySoft.Core.NPOI\EasySoft.Core.NPOI.csproj", "{6E54B5A8-96B5-4739-AC78-57D1BD0F312F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.Core.NPOI", "components\EasySoft.Core.NPOI\EasySoft.Core.NPOI.csproj", "{6E54B5A8-96B5-4739-AC78-57D1BD0F312F}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.SenparcEx", "infrastructure\EasySoft.SenparcEx\EasySoft.SenparcEx.csproj", "{013FCC47-0160-4B97-8256-B8B1BD2A130C}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasySoft.SenparcEx", "components\EasySoft.SenparcEx\EasySoft.SenparcEx.csproj", "{013FCC47-0160-4B97-8256-B8B1BD2A130C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "infrastructure", "infrastructure", "{65AFCFE2-59A9-4704-A9BE-A5B83F944E88}"
 	ProjectSection(SolutionItems) = preProject
@@ -28,51 +28,51 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoFacTest", "test\AutoFac
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Config", "infrastructure\EasySoft.Core.Config\EasySoft.Core.Config.csproj", "{3BA2690C-5395-4B9C-83A3-E6CA11FBFCE5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Web.Framework", "infrastructure\EasySoft.Core.Web.Framework\EasySoft.Core.Web.Framework.csproj", "{E7040D87-0900-424F-987E-8150135362E9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Web.Framework", "frameworks\EasySoft.Core.Web.Framework\EasySoft.Core.Web.Framework.csproj", "{E7040D87-0900-424F-987E-8150135362E9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.GeneralLogTransceiver", "infrastructure\EasySoft.Core.GeneralLogTransceiver\EasySoft.Core.GeneralLogTransceiver.csproj", "{5D383514-6D98-4638-8D9B-99C98ED46E24}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.GeneralLogTransceiver", "frameworks\EasySoft.Core.GeneralLogTransceiver\EasySoft.Core.GeneralLogTransceiver.csproj", "{5D383514-6D98-4638-8D9B-99C98ED46E24}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.ExchangeRegulation", "infrastructure\EasySoft.Core.ExchangeRegulation\EasySoft.Core.ExchangeRegulation.csproj", "{89744B4F-C6C4-4870-A96D-795859DBDF7D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AutoFac", "infrastructure\EasySoft.Core.AutoFac\EasySoft.Core.AutoFac.csproj", "{DEB4B7BB-B9FC-4ECC-91E6-9F3A58E24FA6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AutoFac", "components\EasySoft.Core.AutoFac\EasySoft.Core.AutoFac.csproj", "{DEB4B7BB-B9FC-4ECC-91E6-9F3A58E24FA6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.ErrorLogTransceiver", "infrastructure\EasySoft.Core.ErrorLogTransceiver\EasySoft.Core.ErrorLogTransceiver.csproj", "{54311193-8614-471F-96AA-3F9CDC97EB8D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.ErrorLogTransceiver", "frameworks\EasySoft.Core.ErrorLogTransceiver\EasySoft.Core.ErrorLogTransceiver.csproj", "{54311193-8614-471F-96AA-3F9CDC97EB8D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.PermissionVerification", "infrastructure\EasySoft.Core.PermissionVerification\EasySoft.Core.PermissionVerification.csproj", "{99E229A1-0413-4C88-BCD2-D9FCF02B1FE5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.PermissionVerification", "frameworks\EasySoft.Core.PermissionVerification\EasySoft.Core.PermissionVerification.csproj", "{99E229A1-0413-4C88-BCD2-D9FCF02B1FE5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.PrepareStartWork", "infrastructure\EasySoft.Core.PrepareStartWork\EasySoft.Core.PrepareStartWork.csproj", "{BBE150E2-A39E-4740-8ECE-CE1D85F6F2A2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.PrepareStartWork", "frameworks\EasySoft.Core.PrepareStartWork\EasySoft.Core.PrepareStartWork.csproj", "{BBE150E2-A39E-4740-8ECE-CE1D85F6F2A2}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Swagger", "infrastructure\EasySoft.Core.Swagger\EasySoft.Core.Swagger.csproj", "{94D99BC3-5FD0-4D9C-B8E1-F0DA5842AAE4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Hangfire", "infrastructure\EasySoft.Core.Hangfire\EasySoft.Core.Hangfire.csproj", "{4AC651EA-B15C-4147-BFF9-963874EDEABD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Hangfire", "components\EasySoft.Core.Hangfire\EasySoft.Core.Hangfire.csproj", "{4AC651EA-B15C-4147-BFF9-963874EDEABD}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "transceiver 收发器", "transceiver 收发器", "{A4A52E96-6D09-4234-BD3F-FF1EEFBBAEC2}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.EntityFramework", "infrastructure\EasySoft.Core.EntityFramework\EasySoft.Core.EntityFramework.csproj", "{FE89CDFC-5A5F-4027-8C1C-35ACEECF725C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.CacheImplementation", "infrastructure\EasySoft.Core.CacheImplementation\EasySoft.Core.CacheImplementation.csproj", "{38C8DFFF-B515-4853-8DE3-E97B90440C08}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.CacheImplementation", "components\EasySoft.Core.CacheImplementation\EasySoft.Core.CacheImplementation.csproj", "{38C8DFFF-B515-4853-8DE3-E97B90440C08}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "configures-配置-本地-动态远端", "configures-配置-本地-动态远端", "{5CFBCD84-655E-4724-A0FF-03C2390C471E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AccessWayTransceiver", "infrastructure\EasySoft.Core.AccessWayTransceiver\EasySoft.Core.AccessWayTransceiver.csproj", "{B716B52E-EFF6-4D72-AC26-4D2DE89DC18C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AccessWayTransceiver", "frameworks\EasySoft.Core.AccessWayTransceiver\EasySoft.Core.AccessWayTransceiver.csproj", "{B716B52E-EFF6-4D72-AC26-4D2DE89DC18C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.UtilityTools.Standard", "infrastructure\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj", "{944A05EB-EF3A-4D14-8E0A-97C2A69DDCCB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.UtilityTools.Standard", "components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj", "{944A05EB-EF3A-4D14-8E0A-97C2A69DDCCB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.CacheCore", "infrastructure\EasySoft.Core.CacheCore\EasySoft.Core.CacheCore.csproj", "{654190D6-2418-428A-BB8B-B52D7C2C81C2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.CacheCore", "components\EasySoft.Core.CacheCore\EasySoft.Core.CacheCore.csproj", "{654190D6-2418-428A-BB8B-B52D7C2C81C2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.EasyToken", "infrastructure\EasySoft.Core.EasyToken\EasySoft.Core.EasyToken.csproj", "{54446A01-ABB4-47F2-BD3C-5141C78A68F7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.EasyToken", "frameworks\EasySoft.Core.EasyToken\EasySoft.Core.EasyToken.csproj", "{54446A01-ABB4-47F2-BD3C-5141C78A68F7}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AuthenticationCore", "infrastructure\EasySoft.Core.AuthenticationCore\EasySoft.Core.AuthenticationCore.csproj", "{97E98F31-941D-483D-AD77-2D7123099E53}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AuthenticationCore", "frameworks\EasySoft.Core.AuthenticationCore\EasySoft.Core.AuthenticationCore.csproj", "{97E98F31-941D-483D-AD77-2D7123099E53}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.JsonWebToken", "infrastructure\EasySoft.Core.JsonWebToken\EasySoft.Core.JsonWebToken.csproj", "{D6C37C08-D12B-4E8A-B0EA-4D7529AFB5A2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.JsonWebToken", "frameworks\EasySoft.Core.JsonWebToken\EasySoft.Core.JsonWebToken.csproj", "{D6C37C08-D12B-4E8A-B0EA-4D7529AFB5A2}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.FluentEmail", "infrastructure\EasySoft.Core.FluentEmail\EasySoft.Core.FluentEmail.csproj", "{183EBB37-E62E-4853-B51D-1404F077F08B}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "waitWorks", "waitWorks", "{197B7656-8BFE-49AA-AA1E-C511B75B26B6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Dapper", "infrastructure\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj", "{599688FF-6ED9-45FE-950F-F879385FD4BF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Dapper", "components\EasySoft.Core.Dapper\EasySoft.Core.Dapper.csproj", "{599688FF-6ED9-45FE-950F-F879385FD4BF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceNLog.Abstractions", "infrastructure\EasySoft.Core.AdvanceNLog.Abstractions\EasySoft.Core.AdvanceNLog.Abstractions.csproj", "{AB90E06C-7972-45B6-AE0D-D5E0CBCF196F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceNLog.Abstractions", "components\EasySoft.Core.AdvanceNLog.Abstractions\EasySoft.Core.AdvanceNLog.Abstractions.csproj", "{AB90E06C-7972-45B6-AE0D-D5E0CBCF196F}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AgileConfig", "infrastructure\EasySoft.Core.AgileConfig\EasySoft.Core.AgileConfig.csproj", "{3558FAF0-1C76-449E-AB31-4791EBB8A568}"
 EndProject
@@ -82,15 +82,15 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgileConfigClientConsoleTes
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.DynamicConfig", "infrastructure\EasySoft.Core.DynamicConfig\EasySoft.Core.DynamicConfig.csproj", "{9113ECC7-95CB-41C0-A3E1-7EB0F2AA59F2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MiniProfiler", "infrastructure\EasySoft.Core.MiniProfiler\EasySoft.Core.MiniProfiler.csproj", "{3BCEA092-D7FB-483B-A8C9-370865B99C9B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MiniProfiler", "components\EasySoft.Core.MiniProfiler\EasySoft.Core.MiniProfiler.csproj", "{3BCEA092-D7FB-483B-A8C9-370865B99C9B}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "m-maintenance-运行维护", "m-maintenance-运行维护", "{F588C52F-F0DA-4B91-80A1-342BED14F51B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.HealthChecks", "infrastructure\EasySoft.Core.HealthChecks\EasySoft.Core.HealthChecks.csproj", "{B3257152-FFA2-4054-8CDC-368902816A0F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.HealthChecks", "components\EasySoft.Core.HealthChecks\EasySoft.Core.HealthChecks.csproj", "{B3257152-FFA2-4054-8CDC-368902816A0F}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConfigurationTest", "test\ConfigurationTest\ConfigurationTest.csproj", "{159CECE3-508F-4127-9D4A-ACB42B392DA4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.SqlLogTransceiver", "infrastructure\EasySoft.Core.SqlLogTransceiver\EasySoft.Core.SqlLogTransceiver.csproj", "{1A93F2C3-8A08-4416-85A0-8DBBFC986AEB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.SqlLogTransceiver", "frameworks\EasySoft.Core.SqlLogTransceiver\EasySoft.Core.SqlLogTransceiver.csproj", "{1A93F2C3-8A08-4416-85A0-8DBBFC986AEB}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "b-data", "b-data", "{3E4998D6-8F35-4340-9F9E-AA686E6E72D3}"
 EndProject
@@ -98,15 +98,15 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "common", "common", "{8A2DE0
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "special", "special", "{06E84422-05FE-4497-A560-2DF2690196A7}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Mapster", "infrastructure\EasySoft.Core.Mapster\EasySoft.Core.Mapster.csproj", "{2D32321E-AA5B-47DB-B1EE-13AF3731E6FC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Mapster", "components\EasySoft.Core.Mapster\EasySoft.Core.Mapster.csproj", "{2D32321E-AA5B-47DB-B1EE-13AF3731E6FC}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "visualization", "visualization", "{49B4F92D-C3EB-48E5-84F0-0485F5865D1C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.LogDashboard", "infrastructure\EasySoft.Core.LogDashboard\EasySoft.Core.LogDashboard.csproj", "{D6443E6E-A86A-4A3E-8980-591E62A0576C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.LogDashboard", "components\EasySoft.Core.LogDashboard\EasySoft.Core.LogDashboard.csproj", "{D6443E6E-A86A-4A3E-8980-591E62A0576C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "b-auxiliary-环境辅助", "b-auxiliary-环境辅助", "{3C2BF92B-CDEF-4ED2-AC2A-D5AED27710E2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.EnvironmentAuxiliary", "infrastructure\EasySoft.Core.EnvironmentAuxiliary\EasySoft.Core.EnvironmentAuxiliary.csproj", "{2851A520-E033-4ECB-BC2A-D93B84707E0C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.EnvironmentAuxiliary", "components\EasySoft.Core.EnvironmentAuxiliary\EasySoft.Core.EnvironmentAuxiliary.csproj", "{2851A520-E033-4ECB-BC2A-D93B84707E0C}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Gateway.Envoy", "distribution\getway\EasySoft.Core.Gateway.Envoy\EasySoft.Core.Gateway.Envoy.csproj", "{2A8E951B-7D32-4F5E-BE7C-0FC6DC7EC0DC}"
 EndProject
@@ -136,15 +136,15 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.BootstrapBlaz
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.FreeSql", "infrastructure\EasySoft.Core.FreeSql\EasySoft.Core.FreeSql.csproj", "{C4A263C2-A021-4072-AA91-803E7F6758CD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Dapper.Elegant", "infrastructure\EasySoft.Core.Dapper.Elegant\EasySoft.Core.Dapper.Elegant.csproj", "{EC2B954F-ADB9-4A1A-8C31-63E6954825A5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Dapper.Elegant", "components\EasySoft.Core.Dapper.Elegant\EasySoft.Core.Dapper.Elegant.csproj", "{EC2B954F-ADB9-4A1A-8C31-63E6954825A5}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "s-storage-存储", "s-storage-存储", "{DD5ECD17-FD19-48D0-A02D-1C77ECA56FB7}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MinIO", "infrastructure\EasySoft.Core.MinIO\EasySoft.Core.MinIO.csproj", "{AEA0BB1C-C188-4CD2-9D56-D0F2759BD0A3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Minio", "components\EasySoft.Core.Minio\EasySoft.Core.Minio.csproj", "{AEA0BB1C-C188-4CD2-9D56-D0F2759BD0A3}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "services", "services", "{FDF888EA-C911-46BF-BD67-27DD566E1555}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Sql", "infrastructure\EasySoft.Core.Sql\EasySoft.Core.Sql.csproj", "{F945C696-8E30-4435-98EA-1F53AFB84939}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Sql", "components\EasySoft.Core.Sql\EasySoft.Core.Sql.csproj", "{F945C696-8E30-4435-98EA-1F53AFB84939}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "elementary", "elementary", "{044BF196-C30A-4582-ACED-E548C67F7827}"
 EndProject
@@ -162,9 +162,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lock", "lock", "{4368A973-A
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.DistributedLock.RedLock", "infrastructure\EasySoft.Core.DistributedLock.RedLock\EasySoft.Core.DistributedLock.RedLock.csproj", "{6DF403AD-352C-4158-9E87-8F94E4C27F93}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceNLog.Exceptionless", "infrastructure\EasySoft.Core.AdvanceNLog.Exceptionless\EasySoft.Core.AdvanceNLog.Exceptionless.csproj", "{017833B0-2F19-4E36-A806-0AE69BD22DD1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceNLog.Exceptionless", "components\EasySoft.Core.AdvanceNLog.Exceptionless\EasySoft.Core.AdvanceNLog.Exceptionless.csproj", "{017833B0-2F19-4E36-A806-0AE69BD22DD1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.FeatureManagement", "infrastructure\EasySoft.Core.FeatureManagement\EasySoft.Core.FeatureManagement.csproj", "{DE3D6E75-822C-4863-9675-23768F5579DD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.FeatureManagement", "components\EasySoft.Core.FeatureManagement\EasySoft.Core.FeatureManagement.csproj", "{DE3D6E75-822C-4863-9675-23768F5579DD}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "crawling", "crawling", "{681521C1-B263-42B3-B430-FD11D331BD7A}"
 EndProject
@@ -192,9 +192,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "distribute", "distribute", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MiniIO", "infrastructure\EasySoft.Core.MiniIO\EasySoft.Core.MiniIO.csproj", "{5FFCFE10-CDFC-40F3-96E8-89302F08D60B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Data", "infrastructure\EasySoft.Core.Data\EasySoft.Core.Data.csproj", "{3E305EDD-FABC-49E9-B7CC-A18911C788BD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Data", "components\EasySoft.Core.Data\EasySoft.Core.Data.csproj", "{3E305EDD-FABC-49E9-B7CC-A18911C788BD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MediatR", "infrastructure\EasySoft.Core.MediatR\EasySoft.Core.MediatR.csproj", "{BA0CA6DB-D349-4FA4-827D-4240E00EBE61}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MediatR", "components\EasySoft.Core.MediatR\EasySoft.Core.MediatR.csproj", "{BA0CA6DB-D349-4FA4-827D-4240E00EBE61}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "schema 开发模式", "schema 开发模式", "{6FBBDCA0-7DA2-433B-AB33-F68B8C7F0128}"
 EndProject
@@ -210,11 +210,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Ddd.Service.Depend
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "business 基础业务", "business 基础业务", "{7928CAF2-D3F1-4951-9369-B526E44F1FAD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MultiTenant", "infrastructure\EasySoft.Core.MultiTenant\EasySoft.Core.MultiTenant.csproj", "{94CBB91F-B6C1-45D2-9A5F-2869CFE44761}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MultiTenant", "frameworks\EasySoft.Core.MultiTenant\EasySoft.Core.MultiTenant.csproj", "{94CBB91F-B6C1-45D2-9A5F-2869CFE44761}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "t-sms-短信", "t-sms-短信", "{E1BAB9E5-5201-457C-82FE-0149A1AAC39C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.LuoSiMao", "infrastructure\EasySoft.Core.LuoSiMao\EasySoft.Core.LuoSiMao.csproj", "{47719C89-60EF-4D59-B222-1515DA30BB61}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.LuoSiMao", "components\EasySoft.Core.LuoSiMao\EasySoft.Core.LuoSiMao.csproj", "{47719C89-60EF-4D59-B222-1515DA30BB61}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "simple", "simple", "{3D79C51E-BA5B-44BA-8943-0CE65F38AD6C}"
 EndProject
@@ -316,7 +316,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{EEC50F5C-E
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Simple.AccountCenter.Console", "simple\monomer\EasySoft.Simple.AccountCenter.Console\EasySoft.Simple.AccountCenter.Console.csproj", "{C880DA09-4095-4B1F-86B0-A5BB583AF330}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Grpc", "infrastructure\EasySoft.Core.Grpc\EasySoft.Core.Grpc.csproj", "{F2B12BBF-9E40-440E-AD2B-885FD35FA325}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Grpc", "components\EasySoft.Core.Grpc\EasySoft.Core.Grpc.csproj", "{F2B12BBF-9E40-440E-AD2B-885FD35FA325}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "document 文档工具", "document 文档工具", "{B3B2B8B0-3719-47C9-9695-6C04A303C14B}"
 EndProject
@@ -340,7 +340,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Simple.Tradition.S
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.PermissionServer", "infrastructure\EasySoft.Core.PermissionServer\EasySoft.Core.PermissionServer.csproj", "{B1B8C600-06AB-46E0-A3A4-A303CD088D7F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Refit", "infrastructure\EasySoft.Core.Refit\EasySoft.Core.Refit.csproj", "{94780A32-A7F8-499C-90DD-9DA2A4221D06}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Refit", "components\EasySoft.Core.Refit\EasySoft.Core.Refit.csproj", "{94780A32-A7F8-499C-90DD-9DA2A4221D06}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Simple.Tradition.ApplicationConfig", "simple\monomer\EasySoft.Simple.Tradition.ApplicationConfig\EasySoft.Simple.Tradition.ApplicationConfig.csproj", "{D8082690-1536-4548-B6FD-E5834E9DC977}"
 EndProject
@@ -374,9 +374,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "appSecurity", "appSecurity"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AppSecurityServer.Core", "infrastructure\EasySoft.Core.AppSecurityServer.Core\EasySoft.Core.AppSecurityServer.Core.csproj", "{0FFCCE03-A5B7-4FC8-965B-EB7D07B66B33}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AppSecurityVerification", "infrastructure\EasySoft.Core.AppSecurityVerification\EasySoft.Core.AppSecurityVerification.csproj", "{648050D2-EAAE-409B-9689-8C2F563CDB25}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AppSecurityVerification", "frameworks\EasySoft.Core.AppSecurityVerification\EasySoft.Core.AppSecurityVerification.csproj", "{648050D2-EAAE-409B-9689-8C2F563CDB25}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.ChannelCheckTransceiver", "infrastructure\EasySoft.Core.ChannelCheckTransceiver\EasySoft.Core.ChannelCheckTransceiver.csproj", "{67B792D0-C4B5-4014-ACEA-4A918B941700}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.ChannelCheckTransceiver", "frameworks\EasySoft.Core.ChannelCheckTransceiver\EasySoft.Core.ChannelCheckTransceiver.csproj", "{67B792D0-C4B5-4014-ACEA-4A918B941700}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.UserLogicCore", "infrastructure\EasySoft.Core.UserLogicCore\EasySoft.Core.UserLogicCore.csproj", "{6A4F2CA0-6A48-46C0-8E5D-B85290BC173D}"
 EndProject
@@ -392,9 +392,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "b-log-日志", "b-log-日�
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "z-other", "z-other", "{B4CDA329-787B-4D4A-8676-938998D2678C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Entities.Common", "infrastructure\EasySoft.Core.Entities.Common\EasySoft.Core.Entities.Common.csproj", "{AF2AFB0A-7CC9-471D-B66F-7480BCA77537}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Entities.Sql.Common", "frameworks\EasySoft.Core.Entities.Sql.Common\EasySoft.Core.Entities.Sql.Common.csproj", "{AF2AFB0A-7CC9-471D-B66F-7480BCA77537}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Dapper.AspNetCore", "infrastructure\EasySoft.Core.Dapper.AspNetCore\EasySoft.Core.Dapper.AspNetCore.csproj", "{9ED0AE0B-864D-4BB4-890B-C3D5BB63F10B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Dapper.AspNetCore", "components\EasySoft.Core.Dapper.AspNetCore\EasySoft.Core.Dapper.AspNetCore.csproj", "{9ED0AE0B-864D-4BB4-890B-C3D5BB63F10B}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "project-framework 项目框架", "project-framework 项目框架", "{6D4A7EFA-4C9B-4EC8-B145-B9A851A2DE5D}"
 EndProject
@@ -406,15 +406,15 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "sql", "sql", "{BA398E7B-56A
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Sql.Creators.Test", "test\EasySoft.Core.Sql.Creators.Test\EasySoft.Core.Sql.Creators.Test.csproj", "{B39CF48A-7494-46BB-BE92-527D99B699FC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.RabbitMQ", "infrastructure\EasySoft.Core.RabbitMQ\EasySoft.Core.RabbitMQ.csproj", "{E89569D8-C9F3-4EC6-969D-DB0CEAD294FE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.RabbitMQ", "components\EasySoft.Core.RabbitMQ\EasySoft.Core.RabbitMQ.csproj", "{E89569D8-C9F3-4EC6-969D-DB0CEAD294FE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.RabbitMQ.Extensions.DependencyInjection", "infrastructure\EasySoft.Core.RabbitMQ.Extensions.DependencyInjection\EasySoft.Core.RabbitMQ.Extensions.DependencyInjection.csproj", "{0F68CA51-67EF-4A5B-AA8A-AD001AC56643}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.RabbitMQ.Extensions.DependencyInjection", "components\EasySoft.Core.RabbitMQ.Extensions.DependencyInjection\EasySoft.Core.RabbitMQ.Extensions.DependencyInjection.csproj", "{0F68CA51-67EF-4A5B-AA8A-AD001AC56643}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "m-message-消息", "m-message-消息", "{CC1D9C19-45EC-481E-B806-557F983B0BE8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Messaging", "infrastructure\EasySoft.Core.Messaging\EasySoft.Core.Messaging.csproj", "{B5626165-9C14-433E-9195-A6ADFF5DAA5F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Messaging", "components\EasySoft.Core.Messaging\EasySoft.Core.Messaging.csproj", "{B5626165-9C14-433E-9195-A6ADFF5DAA5F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Messaging.SlimMessageBus", "infrastructure\EasySoft.Core.Messaging.SlimMessageBus\EasySoft.Core.Messaging.SlimMessageBus.csproj", "{00346165-7F6D-464D-9F20-DF0D1550F97A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Messaging.SlimMessageBus", "components\EasySoft.Core.Messaging.SlimMessageBus\EasySoft.Core.Messaging.SlimMessageBus.csproj", "{00346165-7F6D-464D-9F20-DF0D1550F97A}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "messaging", "messaging", "{9FE6DE5C-FDC5-4A53-AC77-0A8C18467574}"
 EndProject
@@ -432,29 +432,29 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "console", "console", "{1EC2
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Console.Test", "test\EasySoft.Core.Console.Test\EasySoft.Core.Console.Test.csproj", "{6F7FEA5B-19B1-4FA1-9F6B-27675E27DAF5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Web.FrameworkExtra", "infrastructure\EasySoft.Core.Web.FrameworkExtra\EasySoft.Core.Web.FrameworkExtra.csproj", "{E95D9436-F183-40CD-B447-CA110CB54A10}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Web.FrameworkExtra", "frameworks\EasySoft.Core.Web.FrameworkExtra\EasySoft.Core.Web.FrameworkExtra.csproj", "{E95D9436-F183-40CD-B447-CA110CB54A10}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Web.Framework.Kernel", "infrastructure\EasySoft.Core.Web.Framework.Kernel\EasySoft.Core.Web.Framework.Kernel.csproj", "{2376656F-FD7F-48A2-83E1-FCB6CD83FA48}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Web.Framework.Kernel", "frameworks\EasySoft.Core.Web.Framework.Kernel\EasySoft.Core.Web.Framework.Kernel.csproj", "{2376656F-FD7F-48A2-83E1-FCB6CD83FA48}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "web", "web", "{AFF0D433-2FA5-4146-A453-0E27B4086BD1}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Web.Framework.Kernel.Test", "test\EasySoft.Core.Web.Framework.Kernel.Test\EasySoft.Core.Web.Framework.Kernel.Test.csproj", "{1B4876D0-604D-433E-A8E0-A24134FCA28B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceFileRecord", "infrastructure\EasySoft.Core.AdvanceFileRecord\EasySoft.Core.AdvanceFileRecord.csproj", "{FEE06D67-0285-4101-8862-08AFC3B44A7D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceFileRecord", "components\EasySoft.Core.AdvanceFileRecord\EasySoft.Core.AdvanceFileRecord.csproj", "{FEE06D67-0285-4101-8862-08AFC3B44A7D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.TransceiverCore", "infrastructure\EasySoft.Core.TransceiverCore\EasySoft.Core.TransceiverCore.csproj", "{955BB311-6A0D-4610-B02B-BEB7F6F4B1ED}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.TransceiverCore", "components\EasySoft.Core.TransceiverCore\EasySoft.Core.TransceiverCore.csproj", "{955BB311-6A0D-4610-B02B-BEB7F6F4B1ED}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceTrace", "infrastructure\EasySoft.Core.AdvanceTrace\EasySoft.Core.AdvanceTrace.csproj", "{223583F8-8CC7-47B6-B7C9-DDBD1FA0358D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceTrace", "components\EasySoft.Core.AdvanceTrace\EasySoft.Core.AdvanceTrace.csproj", "{223583F8-8CC7-47B6-B7C9-DDBD1FA0358D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Hosting.Framework.Kernel", "infrastructure\EasySoft.Core.Hosting.Framework.Kernel\EasySoft.Core.Hosting.Framework.Kernel.csproj", "{79ED7919-E9FC-4911-B884-619DBF76DDE5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Hosting.Framework.Kernel", "frameworks\EasySoft.Core.Hosting.Framework.Kernel\EasySoft.Core.Hosting.Framework.Kernel.csproj", "{79ED7919-E9FC-4911-B884-619DBF76DDE5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.UtilityTools.AspNetCore", "infrastructure\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj", "{930FFE5C-57B6-450C-A4C0-DACE5A242143}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.UtilityTools.AspNetCore", "components\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj", "{930FFE5C-57B6-450C-A4C0-DACE5A242143}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.CacheAspNetCore", "infrastructure\EasySoft.Core.CacheAspNetCore\EasySoft.Core.CacheAspNetCore.csproj", "{9268E07B-1FAD-45E0-9256-AC90F8678FED}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.CacheAspNetCore", "components\EasySoft.Core.CacheAspNetCore\EasySoft.Core.CacheAspNetCore.csproj", "{9268E07B-1FAD-45E0-9256-AC90F8678FED}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceNLog.AspNetCore", "infrastructure\EasySoft.Core.AdvanceNLog.AspNetCore\EasySoft.Core.AdvanceNLog.AspNetCore.csproj", "{BEBF8C5B-090F-4EF8-AF70-0B8D16AFE9D1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceNLog.AspNetCore", "components\EasySoft.Core.AdvanceNLog.AspNetCore\EasySoft.Core.AdvanceNLog.AspNetCore.csproj", "{BEBF8C5B-090F-4EF8-AF70-0B8D16AFE9D1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MiniProfiler.AspNetCore", "infrastructure\EasySoft.Core.MiniProfiler.AspNetCore\EasySoft.Core.MiniProfiler.AspNetCore.csproj", "{040B8FC0-0F8B-45CE-8927-460638FFAE00}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.MiniProfiler.AspNetCore", "components\EasySoft.Core.MiniProfiler.AspNetCore\EasySoft.Core.MiniProfiler.AspNetCore.csproj", "{040B8FC0-0F8B-45CE-8927-460638FFAE00}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "a-components-组件", "a-components-组件", "{31D75CDF-C7CB-4ECF-8FEC-ED1715B470FA}"
 EndProject
@@ -464,7 +464,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "b-framework-框架", "b-fra
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "r-rpc-远程调用", "r-rpc-远程调用", "{7044B4E5-5E77-4481-BF22-1C5E666E447A}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "z-integration-整合调度", "z-integration-整合调度", "{CB2C0F99-AAA0-4A57-842C-9A1108929A25}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "x-integration-整合调度", "x-integration-整合调度", "{CB2C0F99-AAA0-4A57-842C-9A1108929A25}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "i-Initialization-task-初始化任务", "i-Initialization-task-初始化任务", "{0199AED0-6897-4068-999E-F4F11C07847A}"
 EndProject
@@ -476,11 +476,21 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "t-transceiver-收发器", "
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "m-multi-tenant-多租户", "m-multi-tenant-多租户", "{0DD0609D-4C2A-49FA-B364-488DD29DB29F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Hosting.Scheduler.Kernel", "components\utilities\EasySoft.Core.Hosting.Scheduler.Kernel\EasySoft.Core.Hosting.Scheduler.Kernel.csproj", "{E60C6612-4D9C-4513-A2E7-EC3309911E6B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Hosting.Scheduler.Kernel", "frameworks\EasySoft.Core.Hosting.Scheduler.Kernel\EasySoft.Core.Hosting.Scheduler.Kernel.csproj", "{E60C6612-4D9C-4513-A2E7-EC3309911E6B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceNLog.Hosting", "EasySoft.Core.AdvanceNLog.Hosting\EasySoft.Core.AdvanceNLog.Hosting.csproj", "{3CE151E6-1E6D-423F-86A2-AFC11C217429}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AdvanceNLog.Hosting", "components\EasySoft.Core.AdvanceNLog.Hosting\EasySoft.Core.AdvanceNLog.Hosting.csproj", "{3CE151E6-1E6D-423F-86A2-AFC11C217429}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Hosting.Scheduler.Kernel.Test", "test\EasySoft.Core.Hosting.Scheduler.Kernel.Test\EasySoft.Core.Hosting.Scheduler.Kernel.Test.csproj", "{6B8BEC37-042E-464A-901E-8319FE4F4FFD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "z-endPoints-终端处理", "z-endPoints-终端处理", "{6BF6B2B4-BBE9-4FFF-887D-86E2F0F0C16C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.AccessWaySchedulerHandler", "infrastructures\EasySoft.Core.AccessWaySchedulerHandler\EasySoft.Core.AccessWaySchedulerHandler.csproj", "{BE64AA1B-2366-4598-8C51-08EC44247FE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasySoft.Core.Entities.Sql.Backbone", "infrastructures\EasySoft.Core.Entities.Sql.Backbone\EasySoft.Core.Entities.Sql.Backbone.csproj", "{12C34830-1E05-4066-8BA8-A64CF4E1CF80}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "c-infrastructure-上层基础构建", "c-infrastructure-上层基础构建", "{07F6D801-B580-4A95-A507-C233501B82AA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "b-data", "b-data", "{661E6DEB-6A51-4753-B824-8B356705E9E2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -1064,6 +1074,14 @@ Global
 		{6B8BEC37-042E-464A-901E-8319FE4F4FFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6B8BEC37-042E-464A-901E-8319FE4F4FFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6B8BEC37-042E-464A-901E-8319FE4F4FFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE64AA1B-2366-4598-8C51-08EC44247FE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE64AA1B-2366-4598-8C51-08EC44247FE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE64AA1B-2366-4598-8C51-08EC44247FE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE64AA1B-2366-4598-8C51-08EC44247FE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12C34830-1E05-4066-8BA8-A64CF4E1CF80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12C34830-1E05-4066-8BA8-A64CF4E1CF80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12C34830-1E05-4066-8BA8-A64CF4E1CF80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12C34830-1E05-4066-8BA8-A64CF4E1CF80}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -1295,6 +1313,10 @@ Global
 		{3CE151E6-1E6D-423F-86A2-AFC11C217429} = {27218EBB-5D3D-47E0-9420-D0B543D40758}
 		{E60C6612-4D9C-4513-A2E7-EC3309911E6B} = {CB2C0F99-AAA0-4A57-842C-9A1108929A25}
 		{6B8BEC37-042E-464A-901E-8319FE4F4FFD} = {1EC2D808-2814-48AD-8133-7D0FB478DC3F}
+		{BE64AA1B-2366-4598-8C51-08EC44247FE5} = {6BF6B2B4-BBE9-4FFF-887D-86E2F0F0C16C}
+		{661E6DEB-6A51-4753-B824-8B356705E9E2} = {07F6D801-B580-4A95-A507-C233501B82AA}
+		{12C34830-1E05-4066-8BA8-A64CF4E1CF80} = {661E6DEB-6A51-4753-B824-8B356705E9E2}
+		{6BF6B2B4-BBE9-4FFF-887D-86E2F0F0C16C} = {07F6D801-B580-4A95-A507-C233501B82AA}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {C4669C79-A743-449E-B15F-4FA048B8482F}

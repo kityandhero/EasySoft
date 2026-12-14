@@ -8,7 +8,7 @@ namespace EasySoft.Simple.Tradition.Common.Enums;
 public abstract class ApplicationChannelCollection
 {
     /// <summary>
-    /// 客户端接口
+    /// 客户端接口  
     /// </summary>
     public static readonly Channel ClientWebApi = new(
         "8de67b08a9c944a48b6260fbfe590173",

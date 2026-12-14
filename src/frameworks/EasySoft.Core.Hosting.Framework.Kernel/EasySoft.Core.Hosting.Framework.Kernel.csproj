@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Extensions.Hosting"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceNLog.Hosting\EasySoft.Core.AdvanceNLog.Hosting.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.AdvanceNLog.Abstractions\EasySoft.Core.AdvanceNLog.Abstractions.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.CacheCore\EasySoft.Core.CacheCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.CacheImplementation\EasySoft.Core.CacheImplementation.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Data\EasySoft.Core.Data.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Mapster\EasySoft.Core.Mapster.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.MediatR\EasySoft.Core.MediatR.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Messaging.SlimMessageBus\EasySoft.Core.Messaging.SlimMessageBus.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.MiniProfiler\EasySoft.Core.MiniProfiler.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.ErrorLogTransceiver\EasySoft.Core.ErrorLogTransceiver.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.GeneralLogTransceiver\EasySoft.Core.GeneralLogTransceiver.csproj"/>
+        <ProjectReference Include="..\EasySoft.Core.SqlLogTransceiver\EasySoft.Core.SqlLogTransceiver.csproj"/>
+    </ItemGroup>
+
+</Project>

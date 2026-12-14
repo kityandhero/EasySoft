@@ -8,10 +8,14 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <ProjectReference Include="..\..\..\components\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
         <ProjectReference Include="..\..\..\infrastructure\EasySoft.Core.Config\EasySoft.Core.Config.csproj"/>
         <ProjectReference Include="..\..\..\infrastructure\EasySoft.Core.EntityFramework.MySql\EasySoft.Core.EntityFramework.MySql.csproj"/>
         <ProjectReference Include="..\..\..\infrastructure\EasySoft.Core.EntityFramework.SqlServer\EasySoft.Core.EntityFramework.SqlServer.csproj"/>
-        <ProjectReference Include="..\..\..\infrastructure\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj"/>
+        <ProjectReference Include="..\..\..\components\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

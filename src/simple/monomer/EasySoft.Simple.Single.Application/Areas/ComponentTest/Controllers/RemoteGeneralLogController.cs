@@ -45,7 +45,7 @@ public class RemoteGeneralLogController : AreaControllerCore
     /// <summary>
     /// SubscribeMessage
     /// </summary>
-    /// <param name="generalLogTransitiveMessage
+    /// <param name="generalLogTransitiveMessage"></param>
     [CapSubscribe("EasySoft.GeneralLog")]
     public void SubscribeMessage(IGeneralLogTransitiveMessage generalLogTransitiveMessage)
     {

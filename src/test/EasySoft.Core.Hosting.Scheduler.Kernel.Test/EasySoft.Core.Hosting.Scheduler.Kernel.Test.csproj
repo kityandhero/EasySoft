@@ -8,7 +8,8 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\..\components\utilities\EasySoft.Core.Hosting.Scheduler.Kernel\EasySoft.Core.Hosting.Scheduler.Kernel.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.Hosting.Scheduler.Kernel\EasySoft.Core.Hosting.Scheduler.Kernel.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.Hosting.Scheduler.Kernel\EasySoft.Core.Hosting.Scheduler.Kernel.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

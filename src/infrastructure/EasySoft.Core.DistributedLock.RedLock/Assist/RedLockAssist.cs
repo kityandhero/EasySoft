@@ -6,7 +6,7 @@ namespace EasySoft.Core.DistributedLock.RedLock.Assist;
 
 internal static class RedLockAssist
 {
-    private static AdvanceRedLockFactory? _lockFactory;
+    private static AdvanceRedLockFactory _lockFactory;
 
     internal static AdvanceRedLockFactory GetAdvanceRedLockFactory(RedLockOptions options)
     {

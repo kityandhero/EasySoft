@@ -23,6 +23,6 @@ namespace EasySoft.Simple.Single.Application
         /// <summary>
         /// Summary
         /// </summary>
-        public string? Summary { get; set; }
+        public string Summary { get; set; }
     }
 }

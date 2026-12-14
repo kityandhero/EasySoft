@@ -6,7 +6,7 @@ public static class WebApplicationBuilderExtensions
 {
     public static WebApplicationBuilder AddAgileConfigClient(
         this WebApplicationBuilder builder,
-        Action<ConfigChangedArg>? action = null
+        Action<ConfigChangedArg> action = null
     )
     {
         StartupDescriptionMessageAssist.AddExecute(

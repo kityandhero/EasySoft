@@ -30,7 +30,7 @@ public class Blog : BaseEntity
     [Description("用户标识")]
     public long UserId { get; set; }
 
-    public ICollection<Post>? Posts { get; set; }
+    public ICollection<Post> Posts { get; set; }
 
     public Blog()
     {

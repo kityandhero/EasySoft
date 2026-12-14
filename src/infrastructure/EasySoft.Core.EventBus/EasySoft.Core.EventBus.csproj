@@ -13,10 +13,13 @@
     </ItemGroup>
 
     <ItemGroup>
+        <ProjectReference Include="..\..\components\EasySoft.Core.Data\EasySoft.Core.Data.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.Config\EasySoft.Core.Config.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.Data\EasySoft.Core.Data.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.RabbitMQ\EasySoft.Core.RabbitMQ.csproj"/>
-        <ProjectReference Include="..\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.Core.RabbitMQ\EasySoft.Core.RabbitMQ.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.IdGenerator\EasySoft.IdGenerator.csproj"/>
     </ItemGroup>
 
 </Project>

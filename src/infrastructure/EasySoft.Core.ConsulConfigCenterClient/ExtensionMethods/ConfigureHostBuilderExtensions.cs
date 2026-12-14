@@ -9,7 +9,7 @@ public static class ConfigureHostBuilderExtensions
     public static ConfigureHostBuilder AddAdvanceConsulConfigCenter<T>(
         this ConfigureHostBuilder builder,
         T channel,
-        Action<IConfiguration>? action = null
+        Action<IConfiguration> action = null
     ) where T : IChannel
     {
         builder.ConfigureAppConfiguration((hostingContext, config) =>

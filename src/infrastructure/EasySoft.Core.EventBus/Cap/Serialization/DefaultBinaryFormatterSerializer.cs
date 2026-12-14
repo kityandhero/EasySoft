@@ -22,7 +22,7 @@ public class DefaultBinaryFormatterSerializer : ISerializer
     /// </summary>
     /// <param name="json">序列化字符串</param>
     /// <returns>CAP消息实体，允许null</returns>
-    public Message? Deserialize(string json)
+    public Message Deserialize(string json)
     {
         throw new NotImplementedException();
     }
@@ -43,7 +43,7 @@ public class DefaultBinaryFormatterSerializer : ISerializer
     /// <param name="transportMessage">底层传输消息</param>
     /// <param name="valueType">消息内容的实体类型，可为null</param>
     /// <returns>CAP消息实体</returns>
-    public ValueTask<Message> DeserializeAsync(TransportMessage transportMessage, Type? valueType)
+    public ValueTask<Message> DeserializeAsync(TransportMessage transportMessage, Type valueType)
     {
         throw new NotImplementedException();
     }

@@ -8,15 +8,18 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.AspNetCore\EasySoft.UtilityTools.AspNetCore.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Core\EasySoft.UtilityTools.Core.csproj"/>
+        <ProjectReference Include="..\..\components\EasySoft.UtilityTools.Standard\EasySoft.UtilityTools.Standard.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.AuthenticationCore\EasySoft.Core.AuthenticationCore.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.JsonWebToken\EasySoft.Core.JsonWebToken.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.Web.Framework.Kernel\EasySoft.Core.Web.Framework.Kernel.csproj"/>
+        <ProjectReference Include="..\..\frameworks\EasySoft.Core.Web.Framework\EasySoft.Core.Web.Framework.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.EntityFramework.MySql\EasySoft.Core.EntityFramework.MySql.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.EntityFramework.SqlServer\EasySoft.Core.EntityFramework.SqlServer.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.EntityFramework\EasySoft.Core.EntityFramework.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.JsonWebToken\EasySoft.Core.JsonWebToken.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.PermissionServer.Core\EasySoft.Core.PermissionServer.Core.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.PermissionVerification\EasySoft.Core.PermissionVerification.csproj"/>
         <ProjectReference Include="..\EasySoft.Core.Swagger\EasySoft.Core.Swagger.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.Web.Framework.Kernel\EasySoft.Core.Web.Framework.Kernel.csproj"/>
-        <ProjectReference Include="..\EasySoft.Core.Web.Framework\EasySoft.Core.Web.Framework.csproj"/>
     </ItemGroup>
 
     <ItemGroup>

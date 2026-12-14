@@ -18,7 +18,7 @@ public interface IGeneralLogService : IBusinessService
     /// <summary>
     /// SaveAccessWayModelAsync
     /// </summary>
-    /// <param name="generalLogTransitiveMessage
+    /// <param name="generalLogTransitiveMessage"></param>
     /// <returns></returns>
     Task SaveAsync(IGeneralLogTransitiveMessage generalLogTransitiveMessage);
 }

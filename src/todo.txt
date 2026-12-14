@@ -15,3 +15,7 @@ PLC
 GRPC
 
 EntityFrameWork
+
+异常错误存储
+普通日志存储
+Sql日志存储

@@ -68,7 +68,7 @@ public abstract class Repository<TDbContext, TEntity, TKey> : IRepository<TEntit
     public async Task<PageListResult<TEntity>> PageListAsync(
         int pageIndex,
         int pageSize,
-        Expression<Func<TEntity, bool>>? where = null,
+        Expression<Func<TEntity, bool>> where = null,
         bool isAsc = true,
         bool writeChannel = false,
         CancellationToken cancellationToken = default
@@ -89,8 +89,8 @@ public abstract class Repository<TDbContext, TEntity, TKey> : IRepository<TEntit
     public async Task<PageListResult<TEntity>> PageListAsync<TS>(
         int pageIndex,
         int pageSize,
-        Expression<Func<TEntity, bool>>? where = null,
-        Expression<Func<TEntity, TS>>? order = null,
+        Expression<Func<TEntity, bool>> where = null,
+        Expression<Func<TEntity, TS>> order = null,
         bool isAsc = true,
         bool writeChannel = false,
         CancellationToken cancellationToken = default
@@ -218,7 +218,7 @@ public abstract class Repository<TDbContext, TEntity, TKey> : IRepository<TEntit
     public virtual async Task<IEnumerable<TEntity>> SingleListAsync<TTarget>(
         Expression<Func<TEntity, bool>> where,
         Func<TEntity, TTarget> keySelector,
-        IComparer<TTarget>? comparer,
+        IComparer<TTarget> comparer,
         bool descending = false,
         bool writeChannel = false,
         CancellationToken cancellationToken = default
@@ -330,7 +330,7 @@ public abstract class Repository<TDbContext, TEntity, TKey> : IRepository<TEntit
     public virtual async Task<ExecutiveResult<TEntity>> GetAsync<TTarget>(
         Expression<Func<TEntity, bool>> filter,
         Func<TEntity, TTarget> keySelector,
-        IComparer<TTarget>? comparer,
+        IComparer<TTarget> comparer,
         bool descending = false,
         bool writeChannel = false,
         CancellationToken cancellationToken = default
@@ -424,7 +424,7 @@ public abstract class Repository<TDbContext, TEntity, TKey> : IRepository<TEntit
 
     /// <inheritdoc />
     public virtual IQueryable<TEntity> Where(
-        Expression<Func<TEntity, bool>>? expression = null,
+        Expression<Func<TEntity, bool>> expression = null,
         bool writeChannel = false,
         bool noTracking = true
     )

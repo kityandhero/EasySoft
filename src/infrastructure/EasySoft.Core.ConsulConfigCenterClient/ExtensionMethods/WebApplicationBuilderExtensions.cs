@@ -9,7 +9,7 @@ public static class WebApplicationBuilderExtensions
     public static WebApplicationBuilder AddAdvanceConsulConfigCenter<T>(
         this WebApplicationBuilder builder,
         T channel,
-        Action<IConfiguration>? action = null
+        Action<IConfiguration> action = null
     ) where T : IChannel
     {
         StartupDescriptionMessageAssist.AddExecute(
